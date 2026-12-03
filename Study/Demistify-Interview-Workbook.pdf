@@ -1,0 +1,1135 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R /F5 22 0 R /F6 32 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/BaseFont /Times-Bold /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<<
+/BaseFont /Times-Roman /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
+>>
+endobj
+6 0 obj
+<<
+/Border [ 0 0 0 ] /Contents () /Dest [ 25 0 R /XYZ 47 661.2898 0 ] /Rect [ 47 548.8898 548.2756 584.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/Border [ 0 0 0 ] /Contents () /Dest [ 25 0 R /XYZ 47 345.3898 0 ] /Rect [ 47 512.8898 548.2756 548.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/Border [ 0 0 0 ] /Contents () /Dest [ 42 0 R /XYZ 47 508.9898 0 ] /Rect [ 47 476.8898 548.2756 512.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+9 0 obj
+<<
+/Border [ 0 0 0 ] /Contents () /Dest [ 56 0 R /XYZ 47 478.7898 0 ] /Rect [ 47 440.8898 548.2756 476.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/Border [ 0 0 0 ] /Contents () /Dest [ 70 0 R /XYZ 47 227.0898 0 ] /Rect [ 47 404.8898 548.2756 440.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/Border [ 0 0 0 ] /Contents () /Dest [ 76 0 R /XYZ 47 523.0898 0 ] /Rect [ 47 368.8898 548.2756 404.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/Border [ 0 0 0 ] /Contents () /Dest [ 81 0 R /XYZ 47 782.8898 0 ] /Rect [ 47 332.8898 548.2756 368.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/Border [ 0 0 0 ] /Contents () /Dest [ 105 0 R /XYZ 47 782.8898 0 ] /Rect [ 47 296.8898 548.2756 332.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/Annots [ 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R ] /Contents 141 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 140 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/routers/query.py)
+>> /Border [ 0 0 0 ] /Rect [ 404.742 368.7898 456.1585 382.5898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (03-ml-and-retrieval.md)
+>> /Border [ 0 0 0 ] /Rect [ 475.2085 368.7898 511.9395 382.5898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (03-ml-and-retrieval.md)
+>> /Border [ 0 0 0 ] /Rect [ 47 353.6898 122.0375 367.4898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+18 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/retriever.py)
+>> /Border [ 0 0 0 ] /Rect [ 123.3255 226.3898 166.117 240.1898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+19 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/frontend_app/src/components/ConceptDetails.tsx)
+>> /Border [ 0 0 0 ] /Rect [ 181.692 226.3898 276.2335 240.1898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+20 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/chunker.py)
+>> /Border [ 0 0 0 ] /Rect [ 278.8975 141.2898 322.977 155.0898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+21 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/clustering.py)
+>> /Border [ 0 0 0 ] /Rect [ 338.552 141.2898 421.283 155.0898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+22 0 obj
+<<
+/BaseFont /Times-Italic /Encoding /WinAnsiEncoding /Name /F5 /Subtype /Type1 /Type /Font
+>>
+endobj
+23 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/models.py)
+>> /Border [ 0 0 0 ] /Rect [ 91.7235 56.18976 130.0415 69.98976 ] /Subtype /Link /Type /Annot
+>>
+endobj
+24 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/clustering.py)
+>> /Border [ 0 0 0 ] /Rect [ 145.6165 56.18976 180.7375 69.98976 ] /Subtype /Link /Type /Annot
+>>
+endobj
+25 0 obj
+<<
+/Annots [ 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 23 0 R 24 0 R ] /Contents 142 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 140 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+26 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/embedding.py)
+>> /Border [ 0 0 0 ] /Rect [ 287.511 702.5898 344.0335 716.3898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+27 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/train_classifier.py)
+>> /Border [ 0 0 0 ] /Rect [ 359.6085 702.5898 419.328 716.3898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+28 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/routers/query.py)
+>> /Border [ 0 0 0 ] /Rect [ 284.912 617.4898 340.158 631.2898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+29 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/frontend_app/src/components/ConceptMap.tsx)
+>> /Border [ 0 0 0 ] /Rect [ 359.208 617.4898 395.295 631.2898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+30 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/routers/query.py)
+>> /Border [ 0 0 0 ] /Rect [ 378.499 517.2898 428.0065 531.0898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+31 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/explainer.py)
+>> /Border [ 0 0 0 ] /Rect [ 447.0565 517.2898 531.685 531.0898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+32 0 obj
+<<
+/BaseFont /Courier /Encoding /WinAnsiEncoding /Name /F6 /Subtype /Type1 /Type /Font
+>>
+endobj
+33 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/chunker.py)
+>> /Border [ 0 0 0 ] /Rect [ 515.8665 389.9898 533.1165 403.7898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+34 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/chunker.py)
+>> /Border [ 0 0 0 ] /Rect [ 47 374.8898 75.727 388.6898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+35 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/embedding.py)
+>> /Border [ 0 0 0 ] /Rect [ 91.302 374.8898 121.317 388.6898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+36 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/graph_builder.py)
+>> /Border [ 0 0 0 ] /Rect [ 136.892 374.8898 197.2555 388.6898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+37 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/token_budget.py)
+>> /Border [ 0 0 0 ] /Rect [ 196.4885 274.6898 229.712 288.4898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+38 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/tests/test_token_budget.py)
+>> /Border [ 0 0 0 ] /Rect [ 245.287 274.6898 301.8325 288.4898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+39 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/embedding.py)
+>> /Border [ 0 0 0 ] /Rect [ 184.333 174.4898 273.4465 188.2898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+40 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/retriever.py)
+>> /Border [ 0 0 0 ] /Rect [ 289.0215 174.4898 362.794 188.2898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+41 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/retriever.py)
+>> /Border [ 0 0 0 ] /Rect [ 163.265 74.28976 222.3635 88.08976 ] /Subtype /Link /Type /Annot
+>>
+endobj
+42 0 obj
+<<
+/Annots [ 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 31 0 R 33 0 R 34 0 R 35 0 R 36 0 R 
+  37 0 R 38 0 R 39 0 R 40 0 R 41 0 R ] /Contents 143 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 140 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+43 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/models.py)
+>> /Border [ 0 0 0 ] /Rect [ 340.5375 687.4898 404.7305 701.2898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+44 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/routers/upload.py)
+>> /Border [ 0 0 0 ] /Rect [ 420.3055 687.4898 511.9605 701.2898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+45 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/clustering.py)
+>> /Border [ 0 0 0 ] /Rect [ 410.446 602.3898 483.609 616.1898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+46 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/graph_builder.py)
+>> /Border [ 0 0 0 ] /Rect [ 499.184 602.3898 534.9605 616.1898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+47 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/graph_builder.py)
+>> /Border [ 0 0 0 ] /Rect [ 47 587.2898 69.3675 601.0898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+48 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/frontend_app/src/components/FileUpload.tsx)
+>> /Border [ 0 0 0 ] /Rect [ 484.8855 502.1898 532.2105 515.9898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+49 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/tests/test_indexing_progress_contract.py)
+>> /Border [ 0 0 0 ] /Rect [ 47 487.0898 149.8445 500.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+50 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/clustering.py)
+>> /Border [ 0 0 0 ] /Rect [ 47 344.6898 130.375 358.4898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+51 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/graph_builder.py)
+>> /Border [ 0 0 0 ] /Rect [ 99.371 244.4898 168.026 258.2898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+52 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/chunker.py)
+>> /Border [ 0 0 0 ] /Rect [ 183.601 244.4898 265.0555 258.2898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+53 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/explainer.py)
+>> /Border [ 0 0 0 ] /Rect [ 504.677 159.3898 548.3559 173.1898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+54 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/explainer.py)
+>> /Border [ 0 0 0 ] /Rect [ 47 144.2898 73.174 158.0898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+55 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/tests/test_explainer.py)
+>> /Border [ 0 0 0 ] /Rect [ 88.749 144.2898 140.8095 158.0898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+56 0 obj
+<<
+/Annots [ 43 0 R 44 0 R 45 0 R 46 0 R 47 0 R 48 0 R 49 0 R 50 0 R 51 0 R 52 0 R 
+  53 0 R 54 0 R 55 0 R ] /Contents 144 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 140 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+57 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/embedding.py)
+>> /Border [ 0 0 0 ] /Rect [ 259.0485 687.4898 349.105 701.2898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+58 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/tests/test_retriever_integrity.py)
+>> /Border [ 0 0 0 ] /Rect [ 364.68 687.4898 462.4185 701.2898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+59 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/frontend_app/src/middleware.ts)
+>> /Border [ 0 0 0 ] /Rect [ 438.276 587.2898 534.4045 601.0898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+60 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/main.py)
+>> /Border [ 0 0 0 ] /Rect [ 52.75 572.1898 150.155 585.9898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+61 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/routers/upload.py)
+>> /Border [ 0 0 0 ] /Rect [ 169.205 572.1898 201.152 585.9898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+62 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/embedding.py)
+>> /Border [ 0 0 0 ] /Rect [ 484.253 471.9898 519.3855 485.7898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+63 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/embedding.py)
+>> /Border [ 0 0 0 ] /Rect [ 47 456.8898 68.712 470.6898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+64 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/explainer.py)
+>> /Border [ 0 0 0 ] /Rect [ 84.287 456.8898 159.98 470.6898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+65 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/frontend_app/src/app/dashboard/page.tsx)
+>> /Border [ 0 0 0 ] /Rect [ 175.555 456.8898 213.873 470.6898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+66 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/embedding.py)
+>> /Border [ 0 0 0 ] /Rect [ 371.5185 356.6898 440.1735 370.4898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+67 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/retriever.py)
+>> /Border [ 0 0 0 ] /Rect [ 455.7485 356.6898 497.9075 370.4898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+68 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/train_classifier.py)
+>> /Border [ 0 0 0 ] /Rect [ 295.791 241.3898 329.6355 255.1898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+69 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (03-ml-and-retrieval.md)
+>> /Border [ 0 0 0 ] /Rect [ 345.2105 241.3898 488.627 255.1898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+70 0 obj
+<<
+/Annots [ 57 0 R 58 0 R 59 0 R 60 0 R 61 0 R 62 0 R 63 0 R 64 0 R 65 0 R 66 0 R 
+  67 0 R 68 0 R 69 0 R ] /Contents 145 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 140 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+71 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/routers/upload.py)
+>> /Border [ 0 0 0 ] /Rect [ 160.0795 531.3898 220.443 545.1898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+72 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/routers/query.py)
+>> /Border [ 0 0 0 ] /Rect [ 239.493 531.3898 294.739 545.1898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+73 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/retriever.py)
+>> /Border [ 0 0 0 ] /Rect [ 313.789 531.3898 356.5805 545.1898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+74 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/frontend_app/src/components/QueryInterface.tsx)
+>> /Border [ 0 0 0 ] /Rect [ 171.2575 209.0898 248.227 222.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+75 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/frontend_app/src/components/ConceptDetails.tsx)
+>> /Border [ 0 0 0 ] /Rect [ 267.277 209.0898 323.167 222.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+76 0 obj
+<<
+/Annots [ 71 0 R 72 0 R 73 0 R 74 0 R 75 0 R ] /Contents 146 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 140 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+77 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/routers/upload.py)
+>> /Border [ 0 0 0 ] /Rect [ 433.4805 434.5898 493.844 448.3898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+78 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/routers/query.py)
+>> /Border [ 0 0 0 ] /Rect [ 512.894 434.5898 541.6325 448.3898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+79 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/routers/query.py)
+>> /Border [ 0 0 0 ] /Rect [ 47 419.4898 70.6325 433.2898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+80 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/explainer.py)
+>> /Border [ 0 0 0 ] /Rect [ 89.6825 419.4898 180.705 433.2898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+81 0 obj
+<<
+/Annots [ 77 0 R 78 0 R 79 0 R 80 0 R ] /Contents 147 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 140 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+82 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/chunker.py)
+>> /Border [ 0 0 0 ] /Rect [ 88 677.5523 217.48 689.2023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+83 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/clustering.py)
+>> /Border [ 0 0 0 ] /Rect [ 88 660.7523 232.42 672.4023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+84 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/embedding.py)
+>> /Border [ 0 0 0 ] /Rect [ 88 643.9523 227.44 655.6023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+85 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/explainer.py)
+>> /Border [ 0 0 0 ] /Rect [ 88 627.1523 227.44 638.8023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+86 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/graph_builder.py)
+>> /Border [ 0 0 0 ] /Rect [ 88 610.3523 247.36 622.0023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+87 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/models.py)
+>> /Border [ 0 0 0 ] /Rect [ 88 593.5523 212.5 605.2023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+88 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/retriever.py)
+>> /Border [ 0 0 0 ] /Rect [ 88 576.7523 227.44 588.4023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+89 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/token_budget.py)
+>> /Border [ 0 0 0 ] /Rect [ 88 559.9523 242.38 571.6023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+90 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/core/train_classifier.py)
+>> /Border [ 0 0 0 ] /Rect [ 88 543.1523 262.3 554.8023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+91 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/frontend_app/src/app/dashboard/page.tsx)
+>> /Border [ 0 0 0 ] /Rect [ 88 526.3523 337 538.0023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+92 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/frontend_app/src/components/ConceptDetails.tsx)
+>> /Border [ 0 0 0 ] /Rect [ 88 509.5523 371.86 521.2023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+93 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/frontend_app/src/components/ConceptMap.tsx)
+>> /Border [ 0 0 0 ] /Rect [ 88 492.7523 351.94 504.4023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+94 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/frontend_app/src/components/FileUpload.tsx)
+>> /Border [ 0 0 0 ] /Rect [ 88 475.9523 351.94 487.6023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+95 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/frontend_app/src/components/QueryInterface.tsx)
+>> /Border [ 0 0 0 ] /Rect [ 88 459.1523 371.86 470.8023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+96 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/frontend_app/src/middleware.ts)
+>> /Border [ 0 0 0 ] /Rect [ 88 442.3523 292.18 454.0023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+97 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/main.py)
+>> /Border [ 0 0 0 ] /Rect [ 88 425.5523 177.64 437.2023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+98 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/routers/query.py)
+>> /Border [ 0 0 0 ] /Rect [ 88 408.7523 222.46 420.4023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+99 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/routers/upload.py)
+>> /Border [ 0 0 0 ] /Rect [ 88 391.9523 227.44 403.6023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+100 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/tests/test_explainer.py)
+>> /Border [ 0 0 0 ] /Rect [ 88 375.1523 257.32 386.8023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+101 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/tests/test_indexing_progress_contract.py)
+>> /Border [ 0 0 0 ] /Rect [ 88 358.3523 341.98 370.0023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+102 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/tests/test_retriever_integrity.py)
+>> /Border [ 0 0 0 ] /Rect [ 88 341.5523 307.12 353.2023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+103 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (../Project/tests/test_token_budget.py)
+>> /Border [ 0 0 0 ] /Rect [ 88 324.7523 272.26 336.4023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+104 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (03-ml-and-retrieval.md)
+>> /Border [ 0 0 0 ] /Rect [ 88 307.9523 197.56 319.6023 ] /Subtype /Link /Type /Annot
+>>
+endobj
+105 0 obj
+<<
+/Annots [ 82 0 R 83 0 R 84 0 R 85 0 R 86 0 R 87 0 R 88 0 R 89 0 R 90 0 R 91 0 R 
+  92 0 R 93 0 R 94 0 R 95 0 R 96 0 R 97 0 R 98 0 R 99 0 R 100 0 R 101 0 R 
+  102 0 R 103 0 R 104 0 R ] /Contents 148 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 140 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+106 0 obj
+<<
+/Outlines 108 0 R /PageMode /UseNone /Pages 140 0 R /Type /Catalog
+>>
+endobj
+107 0 obj
+<<
+/Author () /Creator (Demistify documentation) /Producer (ReportLab PDF Library - \(opensource\)) /Subject (Interview workbook) /Title (Demistify | Interview workbook)
+>>
+endobj
+108 0 obj
+<<
+/Count 7 /First 109 0 R /Last 139 0 R /Type /Outlines
+>>
+endobj
+109 0 obj
+<<
+/Dest [ 14 0 R /XYZ 47 779.8898 0 ] /Next 110 0 R /Parent 108 0 R /Title (Contents)
+>>
+endobj
+110 0 obj
+<<
+/Count -7 /Dest [ 25 0 R /XYZ 47 782.8898 0 ] /First 111 0 R /Last 138 0 R /Next 139 0 R /Parent 108 0 R 
+  /Prev 109 0 R /Title (Technical interview field guide)
+>>
+endobj
+111 0 obj
+<<
+/Dest [ 25 0 R /XYZ 47 661.2898 0 ] /Next 112 0 R /Parent 110 0 R /Title (Two ways to introduce the project)
+>>
+endobj
+112 0 obj
+<<
+/Count -6 /Dest [ 25 0 R /XYZ 47 345.3898 0 ] /First 113 0 R /Last 118 0 R /Next 119 0 R /Parent 110 0 R 
+  /Prev 111 0 R /Title (Foundations)
+>>
+endobj
+113 0 obj
+<<
+/Dest [ 25 0 R /XYZ 47 321.7898 0 ] /Next 114 0 R /Parent 112 0 R /Title (What problem does the map solve?)
+>>
+endobj
+114 0 obj
+<<
+/Dest [ 25 0 R /XYZ 47 221.5898 0 ] /Next 115 0 R /Parent 112 0 R /Prev 113 0 R /Title (What exactly is one search result?)
+>>
+endobj
+115 0 obj
+<<
+/Dest [ 25 0 R /XYZ 47 136.4898 0 ] /Next 116 0 R /Parent 112 0 R /Prev 114 0 R /Title (What is the difference between an embedding and a keyword?)
+>>
+endobj
+116 0 obj
+<<
+/Dest [ 42 0 R /XYZ 47 782.8898 0 ] /Next 117 0 R /Parent 112 0 R /Prev 115 0 R /Title (Does an upload train the AI?)
+>>
+endobj
+117 0 obj
+<<
+/Dest [ 42 0 R /XYZ 47 697.7898 0 ] /Next 118 0 R /Parent 112 0 R /Prev 116 0 R /Title (Where does the visible graph come from?)
+>>
+endobj
+118 0 obj
+<<
+/Dest [ 42 0 R /XYZ 47 612.6898 0 ] /Parent 112 0 R /Prev 117 0 R /Title (What would work without the explanation provider?)
+>>
+endobj
+119 0 obj
+<<
+/Count -7 /Dest [ 42 0 R /XYZ 47 508.9898 0 ] /First 120 0 R /Last 126 0 R /Next 127 0 R /Parent 110 0 R 
+  /Prev 112 0 R /Title (Implementation questions)
+>>
+endobj
+120 0 obj
+<<
+/Dest [ 42 0 R /XYZ 47 485.3898 0 ] /Next 121 0 R /Parent 119 0 R /Title (Follow one method from ZIP to screen)
+>>
+endobj
+121 0 obj
+<<
+/Dest [ 42 0 R /XYZ 47 370.0898 0 ] /Next 122 0 R /Parent 119 0 R /Prev 120 0 R /Title (Why do word count and token count both appear?)
+>>
+endobj
+122 0 obj
+<<
+/Dest [ 42 0 R /XYZ 47 269.8898 0 ] /Next 123 0 R /Parent 119 0 R /Prev 121 0 R /Title (Why can inner product provide cosine ranking?)
+>>
+endobj
+123 0 obj
+<<
+/Dest [ 42 0 R /XYZ 47 169.6898 0 ] /Next 124 0 R /Parent 119 0 R /Prev 122 0 R /Title (How can a less similar document outrank code?)
+>>
+endobj
+124 0 obj
+<<
+/Dest [ 56 0 R /XYZ 47 782.8898 0 ] /Next 125 0 R /Parent 119 0 R /Prev 123 0 R /Title (Why split a batch by tokens as well as chunks?)
+>>
+endobj
+125 0 obj
+<<
+/Dest [ 56 0 R /XYZ 47 682.6898 0 ] /Next 126 0 R /Parent 119 0 R /Prev 124 0 R /Title (Why do two PCA fits appear in one question?)
+>>
+endobj
+126 0 obj
+<<
+/Dest [ 56 0 R /XYZ 47 582.4898 0 ] /Parent 119 0 R /Prev 125 0 R /Title (How does the UI know indexing finished?)
+>>
+endobj
+127 0 obj
+<<
+/Count -8 /Dest [ 56 0 R /XYZ 47 478.7898 0 ] /First 128 0 R /Last 135 0 R /Next 136 0 R /Parent 110 0 R 
+  /Prev 119 0 R /Title (Architecture, ML and security)
+>>
+endobj
+128 0 obj
+<<
+/Dest [ 56 0 R /XYZ 47 455.1898 0 ] /Next 129 0 R /Parent 127 0 R /Title (Why try HDBSCAN and then agglomerative clustering?)
+>>
+endobj
+129 0 obj
+<<
+/Dest [ 56 0 R /XYZ 47 339.8898 0 ] /Next 130 0 R /Parent 127 0 R /Prev 128 0 R /Title (Is a reading-order edge a dependency?)
+>>
+endobj
+130 0 obj
+<<
+/Dest [ 56 0 R /XYZ 47 239.6898 0 ] /Next 131 0 R /Parent 127 0 R /Prev 129 0 R /Title (Why can two explanations labeled \215concept_0\216 differ?)
+>>
+endobj
+131 0 obj
+<<
+/Dest [ 70 0 R /XYZ 47 782.8898 0 ] /Next 132 0 R /Parent 127 0 R /Prev 130 0 R /Title (How are interrupted writes handled?)
+>>
+endobj
+132 0 obj
+<<
+/Dest [ 70 0 R /XYZ 47 682.6898 0 ] /Next 133 0 R /Parent 127 0 R /Prev 131 0 R /Title (What do Clerk and the backend each verify?)
+>>
+endobj
+133 0 obj
+<<
+/Dest [ 70 0 R /XYZ 47 567.3898 0 ] /Next 134 0 R /Parent 127 0 R /Prev 132 0 R /Title (Where can uploaded material travel?)
+>>
+endobj
+134 0 obj
+<<
+/Dest [ 70 0 R /XYZ 47 452.0898 0 ] /Next 135 0 R /Parent 127 0 R /Prev 133 0 R /Title (Which costs grow with the corpus?)
+>>
+endobj
+135 0 obj
+<<
+/Dest [ 70 0 R /XYZ 47 351.8898 0 ] /Parent 127 0 R /Prev 134 0 R /Title (How would you establish model quality?)
+>>
+endobj
+136 0 obj
+<<
+/Dest [ 70 0 R /XYZ 47 227.0898 0 ] /Next 137 0 R /Parent 110 0 R /Prev 127 0 R /Title (Debugging at the whiteboard)
+>>
+endobj
+137 0 obj
+<<
+/Dest [ 76 0 R /XYZ 47 523.0898 0 ] /Next 138 0 R /Parent 110 0 R /Prev 136 0 R /Title (A demonstration you can rehearse)
+>>
+endobj
+138 0 obj
+<<
+/Dest [ 81 0 R /XYZ 47 782.8898 0 ] /Parent 110 0 R /Prev 137 0 R /Title (A practical study sequence)
+>>
+endobj
+139 0 obj
+<<
+/Dest [ 105 0 R /XYZ 47 782.8898 0 ] /Parent 108 0 R /Prev 110 0 R /Title (Source and file index)
+>>
+endobj
+140 0 obj
+<<
+/Count 8 /Kids [ 14 0 R 25 0 R 42 0 R 56 0 R 70 0 R 76 0 R 81 0 R 105 0 R ] /Type /Pages
+>>
+endobj
+141 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1275
+>>
+stream
+Gau0C>BALX'Roe[302`fa,soSQcJM@lsutbgPtr9+,qj;M/<i-0&b^VO_hgL]4m\M^`X+XkORkB5#WU!UAhK8!.N8QH:EH@a;7*ea<CQh[s@HUcuCF/+H=5pc&ro>"<iUW7Ul_!PXgtu)Y8X#@$X*:qr<Wd+>dVcLk12@Y]pt/,7H!j7bDAUJ#.L1iY[/_i9KIurpDMUS,MptjA1lPEuRK0ECs.8)89f#PLNb,8gE9NF$]Mk+0.iVSD(U+9(Q')%;`CsSnn9ed=6t;JD`W6QiB!jfZUqqlPTrG".`iL\T%5p'W"g+"SoX3$e;8##qN]?)qh18Wl<Qdd(P3,/nA1;Z5nD]e?[&i<1VHS\+B$f^^V%o9!Bhqpf1>"7:Dl!aJ)p*d<6IC5dgUk:A:WMi?Yibpj1uCIc=rB9g")YI!WkP+7dJ:`?]FAZNNUm2f^EA\=i?CTD04=HpV3r5]]I&-e@e^et'Bg%%.qG1ARM;4;iOh2]=Tn[KEQB!c)o.O%?C4IZgNjb+]uP5f:DfVYdi'H02+,($pmc'9V4XQm1M-1EaN5G@m`L[OUW#GKq,uB]eBC=`tK8MJ%a5LnUc:FY+Qc=s#]9oWl(K!2Ig&6i`r4RKDEc?O%^21[iNm;m)A(2"-EO&,.0^Fc0"\]hrs"#o%Q;q5Gcuj9Po'c[\=r%3n6cqrQ7Kfu!U>h`+Hp\hMZ'0Gr&l;__ZMNR3NsNWI=X?M"7g7t[e%UVbX"<qfE+/^E7=/5.EE!Q<9,Hm0+Q4mIYp49H-L*J%<'j0tt\Z[K7#HGION1\2e%N)l-@+lGk-d>;LdJ.4*qd?=Rf$Pob.3#F1AHBID]KBYe7O,b:S4=C!h1+"^%0G=^gKIb@So=Qdh5Xc#S^pA8Fj2;kTbW.b@H[R^t+cG@E%hY&B6-S-;K6]fQ8iZ1&0nQKHB?1C(eus53]OLW+m*?9IYRH>s;u:]V@+ajpo:KTu$BXWrkTk;p0`>]L8WusZN06N9^B*:bjknn0CE.J6$D``5%'\5PCKp,hcVr`&h-.;hi-IWo%t-7#7TL`cKNbd.Y11J4DQOqae6_;]9?%IQB:ndiHk,,a=q:21.4brKCp`s#6)?LlPcJ8Qb^/3BQ*S@K<E]-4IJOBWeH2<<HntlF^Mto1[mlYHG-,&<3qM0W3U<"jlNjJR.jTL!M7?29SrQO1&"/0s<T'e_3H_le.uOO.O$bXu+a*9d@IbGaMeX+I8'?pu__o6!%hV%/Wlu4,_A*kN8UY)JE/"s6[a8I$dYViIrWRq@0%'~>endstream
+endobj
+142 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2970
+>>
+stream
+Gau0EgN)%.&q0LUo\4]$*0*Qe\#1fRi_6m4WFTg`D=(mU+L3::-4(/I9%JCgSd$T@NZC.:RT(n[-kbA"53MP='@R6%@fLXQ')d2J5J<+,:?ZRaE>kZqpOTL8c@/!9]0"IZbpK26SM0,M!ae?j72j3fMA#iI(Xpd%m.q+u`VnMIXA`Ti0dSVY3E_$#cgNjJ<'!q]l)J1(e\%ZBjs$^GX)n7jh0l!/^I\XEin'qVVR'-a]I&QY/6Y_6*\#(g.%0j)cD%jFjgJ$pTq-'ZA1FJ6>BYua're$D)cBX>o7]!u<96ZUdV_Fp?e:f&R2%a2>5ZldjDs@*C`VaeU2-i-*HlJ[n+.aYR@,P2gu(2nn8tYtg#3ksA[@A6&@&W:XINlqN?NbL$`0n[mVi\$W3S&F^lf)3lXR;^WT"[D(6l/KXKH+b:9p+\SQRg3AN?L28CCJI%El'->Tj8RX'-`lah-:68lG"i\)Ca?I\E3mYGDXdL-SD/S[%o%AkrcUWr`f@m?Oq&kL%D3VK!<b%TeF?-3Dcnd*Oa[CM.=Yp.hWBW`t[r^--jWjf)K3dnqshF*SIBlG4H965T`G*(N3bZROB!V+8mW7#o[^gk?qs'Qt"YdsmQlr/ODZbcUTGiM(L/;oo)0Bt46M:uo&gWDXO9U#m]bV*_)FD\q%-ZoQ9'es9Pu8ikgqqtuTW$B$t+r4q`N<P`^n%h07#P=Ai>Eq^':5+l7Jb1.X;7r)nog>g7p_-9nspb$&\,I2TPEr\ID"k7\1.t/VM0foBdJ7jm8XIq@Pbie:M)QQM3[;eqp$cZ6tf@?=Kc.R\B*c%WB;TPr#f'R+l)se.3="')9-eiV&d7Co=M$2^$,*dMq`@@TTjA7A-^cs3R`7M<oROe(J4mcNgJZ=*XI8"(%d!)><TP,C?L$:$WV:.7>4V+OF6GW5CJ>rXi93nq7IhPhkD-b=#:_\_$$12Eq#?]WPp7<8uQ.ZJQ"_*S%6L'p=H[lE\$7YV`pMV_(),pg-:f;+2!]pWXrVQGt'LcJ%gK&0V"mo1$0fN1#mlk%]1b;XMcaX;^$;qkoauQk!>d)"XR^QRI\5pko?%fYtTV/Bl%FT-GCneo4I<b2X0B#9AM+CaWapj#*;R*@bK_@0QUE2G/rVR0UnSB@+0h^1c+2*8PWC$W9gU9og@i_5pOD?s/,]7h:;b[NR7`G8JleC103?Q_LD0L29/0:md##_7[)jRHnp#24lnQ?FW:Eo1^b9c=3ZB40?eY!D_UtaJk2^AT-D`%)+NQO-0">5)(!I#fFRt[2:Xe:'<[UprW,N/XY8BYZaXt4iE+sbhd]`qRbf7Gb^fg4N+[1Rjr\=Al]nK`t2cZ<NW!pPcUOM8X:Jb_$n3gFG<W)s$IMVT'3(H3-I<)uX6$AD(7BOsn0\Hm*ge-`ceFs7X_KEL#`lJ>n6b9_5!CD;q#kbRZ\JC$%&W0n=?G:9rI]5C)!!#o<OEjK96Z.D2k<q.n?X?:U#V(2aVnrPBSXM_/l2<_%1?YL\Jjj7[J";*8JhtbZ=;!Nj#Gs;iS^H!e!0tj,_BJr0T3f1lm5='U6+?eA>#V"cBAZ>#[OG_#'GkVheK@`Z_'NE1?_i^DO"3T2MZCJ=o;=G&I]\f&6?\`4JhDJQddX)L0Y^RgbQ4<PTlXJ!7K53h4LI^D5)'_7oh8<Us%J!Rc%peM:d>am'hF\J[kFJAuq=-'._G>XFBJa$@nW\RkF<%4RS>NX?e:[DFQ;JsUY>2$+RW]`o'$]q1kkm[8m'e>tr]KC7rW+GFFS9bANuoEO=#<]_H:'#;Wc#DZ4J,J+rp:tnPKE,qphA(JhR$9(XMDrVUN&,9?.@Qd";3)UXO*<Pa8DhD&PsKH%ROPaL%\Qd'O1S6WC.A8ru3cmCRb*nMHrEOG@FV2"i^/$$LFd$[6#>1.rYE;Djf.2RG&U!2\6IJ88YbJ\L9LN%>``5!/>+AJj9p]K4#!SH;oD89.RUAD-F9LfmCHi6@#gLCFTQ,;4Ts*s'S>*jQ.-?i^bfI=r>a`EY5B<Ya$YVHGK]Sf6cP#Jmd[os#Og'IL$dQgY]C2F,oFsf-G>m<UW)L67la55HR5=e(t-2Y7pVi,eYU.WQi8D+&%f@[N[N+:Tn]Mn-iS^.fM,4oa4SL!uRp]S-3/qmS2of8WNced<OD?\/ap)(Jq8lMc8%=T+m.cPTBe'PkD^'3]IYhY('m.T-S89?:9_78Xn##`@G["WT&QDd*@9R$%C<l#)l%tV<!OUN_>T)`F']+(WctoD,n9c1cFYR[(HS9VAAO1kXa1_k]e]ds*?U*DKs2GB?+uHQN>t=(E(lGml"Ls0%^Q)^?@S)lk_^:dUHtl=-8W,PRB#[TK`kQ4@eMgUT\L_^SVjrHs:96MM%S'Th"7m9*gJrR*`KG`NV,YaiV*62SkCIVml,&gfl3C/DVbVs%pRXh*df0:$%RD6QWEOatI^.LS8a%PWrmf%kHc7LD#`eE5oNQ]r9[W%SkGc5$uO2Igu]:l/uEVNq2[->j2L=h\9=t_5%E3Zi3Z$:403/eA/6`o@%,+*<7@T_O1D.g#Ig)6\?JIjlMB(\DC>5$e,"@Y%s5P2JP*OXCF-t"1L#@$"VlgpPPMepNBp/DS.6JA'HMqlP%"kdeImPP+@ok3)6W!fRaS8bSsk+i>^F$rcAjun;q=-]#NdaT;kj3JC2mV68tDV^qW3WrZ-s03]aT3O8%lL+l%jWkL]2SRSDtoA4D]_2O;["Q;1o#q;j/rddF1LE6g9)k/+kG3!U12PNd%gT\Hek-["S/^aCt*(Z\u_#kkQN#Cf,SM#j@IotZg`G?5liDssjds6D)fBUm#)l%5WD+*5@m':cWMI>f!t-=)SkBo%"u4H=F;^S$o0]Luc&O+JD82GU$d.%*8JqYOXlT<.PC:uZJ@>[73MQh<GK*6XWadHm8QH^>B1fpb2%M<O$G?Z+slre"W*\:r^$#s(XTV.;WbfSeU3EjR`qr=9X:Io6~>endstream
+endobj
+143 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3181
+>>
+stream
+Gau`U@<:2C&cJk>Z/<]I,a\R'OSmU*C<P^4dr?S>Si67`Nkgdik^Z$>J8")sp['"-;3lf)XdkD/-4'a_H[GYH^0S`8`kPXTcO-CbDWo>F9Q<BX)iCQ@P]$Iemr$F"3fCU3VfS<)djSKQ(O-!g7-!AcNY`BUpktL'GX;#r$k(&Qg.=-!RfY*9Y];Ra[:cukCQI=5m7ESm<n=7?RTc,BR[p>!eK99:2a>a8+4u/5nF*%aj#BYW-Q\YE/tsZHK8l78]XaJ/*!a)OH:t"P)!jA`gJT$>T8db_\KtNn0%Vt`jeSnKQas"ln#=m+X)fB1-$`dq=uA@NcO]iQ2H<*^(>>.1XP<;\fl9NW>&S3D]l>@Wc`4C]3iATRNOs-q(MfT)=NFG$W2auXZA-%JAY[G'D;sFK+9n)'%c5:EUaS1kN*#8'l-GVPR;)"2,.T*Ld7%SfjfEV%MmeMSn*Zr.U+90J)d&E8>j,e_E]AWr_*0d)g4kP6I:mSR$8L247S^2"H`oQ'aRs2:8$m#WYAui&dP[9T_Nhit!3-ZYg8T+nfh-h2>M<l!h)2q<4W7+^8Xr[8=\L45'X-bC5#12V=)<Wb[:sa=D'l,:8n9`aBT?.iUE:hT*prUa]GSijoWKO25K>`*9h9h$o?0osM4MqYdHn9fol6mF9bM/(OZVUJg1o?mWnL>4$;I#D'n\bEj"uX#'kg[k2jYUe`scu?cFqe'>6B,<6OHhQ5=ZKrjfO%c6We,:nAYKJVF7$6Hi@XERN:W4a^P9(J`?E-AbS3>/QT%8A'&Mo(L1>IrOk=O,g1$@QV*P+oWrVX3M:0jHK:qb_c`$OHnfTCpSQ&U$lt@ImuZ.T.R=1GlWPgYecdr8HJr^c'"dnn'+V&8pa0(%!n@%>"#GPl?$0D/:Y;P"Qe1W90TA2qmZD*>)rq%f%j>$R2XGdmZ<Qf9D&h"DJdFZ[j>4%6?<i]C)p%\sr`-2rXfCT'X!,*s+NS.fe@*s2)$k0L=pqKSoe#.`G6j*pR&O.1@l^6_g+c+KK5d;gg#^\%9;aEGgIF49QrnT4H*8)gen*!UFh*`fZ&KIU4E*-V4(V6KX?M,q+^AZAP1DBdCSU??!%=/f+pY,3fC0>JKWXAgC4R)-Y^A\q$:geiLmSEp>84)M!4G^>UcJTCjX=b6Y%Ba0`fi(XjLqf-&qAN:;eh<?XI)@5B%s%np*"'\=P%HZOl3sS]2CP2>au_jDI:haXN'KJ7VsI5'Qpe@@XBs+I.0K8ZrmSpS(?"_.uSI.@e@%_q+rUWqoQ<Wl[H%jE<Sg!d0lc]&gXZN3H8X&[U4]]hOTM/8&%%mJNJn'^tiGb>oCWoTKjE,T)j![C,mF:gS=]&$$[^-#$dN*idJC?7#RDjI5q[c:KRkB!V,a]^!WjYXQ2k?m3p`eTF:#^UlPG8PS:>5eY6,J>\3,kWt/H;+?m1cLRadV-RU+uJQ^'TR-e4=EAY!YKu*^\.m3^FKaK8QX**N"jIg`TqH\@9\B?(N@$?ST>_a8_Sdu(]=OQ=(%>u[rX[cjdcZl'>Vb<0*!5&$!_r]p5a6`?;S"DQ:6#Ha>Y[<@lRDB5l<i?+b16VgD!GjcILkW]Y6rc]h*A<^1`-<jLJDQ/$`3j`bA]Z!Tbkt_bV-.4$Gt;h7kcnWJ/D8DkUkK2I"Hs>(Tt%03eK-5d@+W!M_b<n`ZM5f^F*5Ae8*@S=DT+K>kakgn_`j..mhc;rl$Ok$Jui\u:4*2K\%AE@8SK%oQ9nt[*<>m`0`2HR_OH%]]8t)%^S&W:]p&'];C]X;Y6lm?&2j@i`63"*/h.-R?gCC*A\ak6k3T\Co7g0Ji^ad/1[#7nT(HE\TgQ3\<ESYKs//!dH7bZRJFV;8O%s<W96kVM2Z\Mj2%rX[[VQ'`!MeV[k^,d\)AZ$Rk\Tf^U?Pj&+.)5bCIEh#cTIP-egA7LXH/IZ2<no\S-\8;@fl0BguAL9pian$$rd9RQ^Q?O<;fsigoDcN#[.Rm7#5<)0#r-;m:6ZM"X(Sl):gUMnbAgdQJAr(T`aQuV`![sD/aD'-N_oU'1_@U>MlB*X!&!3W0(S0dW8WK"s_UFq1F6c/RI34>on2/(4js4jqsYX03M>0'hGJ$MZ)XKKGj7ZTup%;[T6TaY$$!Q(b`&hG-`oq&^%5N(:p@D'CpeW%:J$iBg6&=Pm.,JU$oO1Mk4mFB/+5pAB.')qPH^12M@sH=+PBG$Ra?n%N%urH_:LDI^LmO@l]bK</E:5q;31R2pN=3L(dGG/`Jo!jVUhnKlP"gTmVPfCA+/=..O!/qQ>S6Y3EVVa,?LXh@sXS^s\!oXtEf-f2#@:R5A3C#'KV"@IEa>6.JkQYrFc^jB6O`l,S'9a4!!pNmO!]"AK^Y%n0>9'E@&ugm_%H*2aIHWs`L$\G;'1q:G%3*(THuB@,*Gc)]C[Nj02/Zb"q4S\7BmK_tmtAIMFgB4Q\3\$PP%gqk3C;l_R_6)B7Qp_/oTg@&/9agb,S.*><,r"OOSM"(q3;#:Wm\QUf@\dcBp5fI%l6gkqamNkg@DchT+l5'D\OV=XSB.ph:aC.F=Tnd_JIg4]c*N-2VKjB[7rT6QH4,KdZb44Pa2Er::ILPGTgA'^S&=tY37[Dt73qND\=j&B06#SIHM3E:2Un@/;A"LD,'lPVR]OI*NHT2c&8XSMdLUU@Z=/Ut4<b:a(oQ1mUCZ[)aSOdAPOY;"sQ2fLB(_8.i3G*N\AU<3u@(%QNRg2[J@fu)_(D]?k6i@']SoA;j+<uJ"a?k#W.FFUpH[-bL^bot>oZ+,)Zc#^f\/d67U"3DR'$jP%j<U`QU5q'sOOC<,-Oe0_"b]2(8LHFeD1-&M8,D?o9Q$8a$Q!2skf6,?-P/>"DAoOV]o[;'1of+7CZ9$>^?e&Of!aD<#SKmDZds:EUL+2U2:c@uX`N#c?kpr87@MFLi[#uMR`q\9R(e'"(8\B&.ljjNj%3(l"jM!OaaBE2?aFj&p<0%uaY.Z@/bl5'J.><LUAI[Q"<_L_\<QZ:PL8-/hla,#<`f;\nMZg]nLRsD1r[W>[\h/WQ7RA%0l5&p)p)S'nMkf-K7E<fANnDAn(P>,'4WC#cGmr4nMl!moG+`7Y.bmE$q>;]%-M/I)G#7=&3aTN0lM!P/FZUAPAuDL0"C<(*/NG_%IWf=Nt$D$65j?HO,_G^Le*[].$gK&7['%Dl0LW9mp_X~>endstream
+endobj
+144 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2917
+>>
+stream
+Gau0D?#Sc5'n+E3\;t>Yel]4/gJ:6bflR>_(=U9]7F>BTZp\+<9;70:m.fK4>Z+Tb+01eD=X8f>7H4:(4nkJiR&9Y8rSP77HFKc\pG'VnXg]"B;+g/Hk_Ji]a/c_"10r6N9;?=6>2g"h,FYd`3*oLIi&=tRdj:F<'c)[^[?G8ilP_;"Y];SpCX;N5f"V-k4HXJ2j[d`f\@eW^M4EGG`fdQJPZ>]S]^2*#rS([mrINOLAXECQT247bQ<=n4DLLM0QEkqkN7m@Jqip)"q!hAQl2%8#eJ.S2N^c$#[SjZ3>W5D+psleAOHOn?]+r^&=k2jg8[?H\+V!N7I[>"YOHlq%!ir]&-tG(&_9o,1G1&hBJ?C!%EEIgfY@Ot\-&JLlXf<kbHd7VlF);8u!sacK>&pX/[U5J`Wo+[(=quGR`"-anTi-c#W_WM&K2#Re-oq+a&Al#CLfUl7]_>9-1=C?2Z`p"hOUmh$V,W2V;*3<a$MW9"+Zl,/nB:YkmW3`'YH(8;-X@\as*N&g2*Gc\RW)44M^=m0#Ib2;;7;_.)ibJ4mi(tO93'n1`V$Gk'$cf#'7Q&*6jK,A`7\mMM*,0KkJP\<5V8NTKG2!kL^M-o^K+[`Hp8I%.I>8(7"cg1p/[pk)Jo=K+fg<KnKrJF&1YL=3107iS>2.BZW.WN'[;s./5C30d`"'7-2#Q%?sAJbOf$Gp9NdVTI*A>hY*Q6jPPtJLZG'Y@;u\uYQ=PpBZ(CE.#,t"QBX8fR+C>%2MDN%4I80JQW2l\jpU<)[GAK.gTJ4G<ksj+A%XY'p1Q)/,EZV>h$2Y-aXYM;hc2n-[!H=!>7\S=hJG?k8XN.9%7@3%#Y.+OHCb36,*d7d;E@8o0%M`j]a+,rr;*iMf6rEFT)iZT\*Q9ZO^m7WX1e]&5S>FO`-o=_>MWdpgU2_Y1M8"SMWHKRc)=W5;r%\J)i>MQn<g>B**\Ru+#$BUqrk')pCNt&"[R96<Lc(-;49E-hJYUsO3fBpRP2_<3>:[a%h&9S*rP>f`VME1"8@3TD!rVPlI*/:">tC%fQ(^nkM.GPN&]`6NO^CjEo(3sL]H+G9Mf8e:ae+10]+FEBs0rU2;/je]cK)CKq'4U3U&3:;jam+7DKoL[`1fSf*X--_?nPalQk'[/'1Hjfn'IdJfAk7mLUulRTPH&0^`FW1n17a6a3\BE)9Rq*LUZg`Iqql]<FsLM]Y2X)'eNM$ZJU7fjhu=b/^3H0L!MaN<9AjB:8`FcVDE.ap8nuUY"2gV^lbb("'3qHUH8R8C&#$4't*:nHQ.6XmLR0<Z'-j(=RJ&_.8h]c_!Mdl"2Jj\$Je"47!&g4oXPBeZQVc35s)rY:2G7I'a9sb+)j9/7e%0e(Ya21CZUpjMp@+fJnIFmoS+FT4AbQf_GF9;1ant5()_\N]=)8c@NCXi.jnW3Q/msd*GU3Vq@3r6idF=^NY1%4s1n(`gaS"=k.uD>O]6,62@AkV?nOOl:8Xdg:?TfelKm%`J2q'.*X=MT!l1sW9O:':jfUD<q4E0-3s-hpQifhVQt7)pq?hoET\+_+HhVc3o8b]T2-c<0XsK=<='.g_*c3R:FG?pmC3s*b3:7S?R'TSI=`cT%4<;5!^7q+"hOlq&es!Zj(/o(C+gcqd2-O/)&87GW2qjL"(]68h6EMCXiqXC8#5B?:]n"_YNp'MIKB\nY_6\:b0KQs]&cKj5PVpikMaBOEA-LtIVmZ;m4e'?dGNR.XmnVI3_A8%qb!Pj.+cH^up.e@:@-hmH89kcZ\].;VCbb9jMVJ5sK1b>bcjQ=@h`7S(Cpf`-c>g%Z0GWth5H1K0X9j<kaH)lY1XD1RSunpopH[a-E7h2GOqa#,B5onEqCnX`=0"&u8`%TV5pFBG@!ms@Qb$REa(kn$npr0oU*"[]$tnIJm#[JV8;]+[9tYa0N$@E?kPaoGl5Clt_'5]k50:]]2qg+l3a;qV<lc[QI9V7"&K6i-o`k!m-4K$@KK[/uM;n8U9;"%EkpN7T-oM`Ho<m_#:]3EP=s!S3dd'!J\pd]<C+to^@_3VAR:O3"JA2k2jLfC(\"A&+B&m'pG)`-TG`td"c%S^^m+`,l?;pSdg+NXIlpU_[?G=6D?FBd"TRgiD7aZ*uDV['&.PD_p?(*^d_VUn]X:<uJXp;`"4O@jIA"Rt",tK8o6M>3fO^8<3cfo:lZ3j7"a##Qa$FSmJa7H1&Hs87q#&Ee/X]2GC5iPNjVlKH\Xo!/LY)BW$5YGj8*VU:gA,ltt#Y'0WILoN"7j4V`W*Q;_FqI*mF2%OXP3VZ[P^eJfOSb`%m=/=q^Tq\E\#$:(ESSR/\4qM.=.Q:8hg&>bNPbsR@dmWRD#KYFZQ;=1S`3;rQcLSBj"u%h!W0=Gm_bS[@Y-jf^4QK;kGE,lk<[docM8Tbm)P2AR60)Tnf9&tIu;4<="%P(FdF>L4K*4`"8."1HI26qh4;YE*9Dk762?7DU'/i7eTsHKSolUml]=6]*/oHeNq10-(tACgT);t9Jus.rHM=`HRqmR/jGf;j#MU3OG,u+tGJ*6mZLG_b:7j/:Z[(o*Y@#0i,Q<sW?-WtQT)n,mGsID7#Tif("_uiVU<D(V<F0;TgtKli9/]SAc96qGL7H;B;/2b7Df#VDl(8%:>9Dn7KR1<-*5BlF>@u!/,$o<0f4:!f`W,f3<Kto$WaX6sld:k];q!j77`f,24l<=(n`l/u]CI?>#qbrY*pD`Lm*FZE^rJ@[!;q/Yi:Yn:5<h95+7B/WiGA]t0[Ec6V78'b.nsXIA2W"q@:S0K8A6nm:QnRk4Rhi`;"Ef\&iX"_08s352Fg\=ZL"p,H+9o+Q;BAMrFR]'*_YnuSD.1mR8nY+q>?7T@ub[H/\ViJ\)M*mjIhn)/^\7Qhql7N[.O0R&_WL?kNK"j,[40Zntslo[HZt+UH2?7~>endstream
+endobj
+145 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3584
+>>
+stream
+Gau`UgN)%<&q/A5bhI/:&r\=o:V0A<DmU6tS6.5leg:np?q=%G>@n)6kc`mm4Wk$M1+]Qpg6+$c,V[]rIJWU#7O1=u7/T-MK_Y714F7g"-l+`\&Z%cCDLN-MD_D%!M#&XNKilRJ@(oktE<j2`_GqLC9+f,;(TliY;OHhT(5djSj'X$J.]f.JjWNTk1L-!KBAYXp+cR,GG062TFfH""URe]"-gRL+`S^YEDLNB\hiJjCiTJFNq/RNEK.U`Jc;WF2)b%-]ZWF,^,/<r+-B$P=g=BA'2YjIgPnBQek0dHYUi<>K)^ET.[MJ.7^cG=A-O]17f]Z4=$DXbm<n5(S<5mbX4,(*3V_C)ChK60;4<A.d)MJXg'Ru0.mW?o\d7TBmnPP;-g/@'*.%0OKLHsYA;G%_7bjFofGEk8$a#GYDd2:N%2mq2eWS6lG2E5T!'aA*4A2/\@pVH(l0mhH8A[B/:>(>ql=#4+:nE/B*Q5/CW.LDk]m:1<pIFlX/'b"tS;`.=fJ3^c!0iD+dRX,?Kg01q.f/Pa`G"1V3E9tubONa0L+TbaG.*tuE3P!/LF:<>jFA8TQ=dB;$pY*G6\5K[C)^8P)T$3\(/JV=CW`g93joj[*Hq5qipXjkLJ9;.]Q>WtQ?A]^MX1O\,1+I3Mb5l818OUQ$Jo;%6A/.UU&L>OVM,M"3dmZ5<!Qa..O03&Cg\Wc>o,qXpB#+PP<m:Q,r:Y]J*sQ>uf8F"rq;Tj]r![Nm_kGc#S-*/WZV?f!8&%bF(m7&\;T\oU-_2Y(nQi-</c1A+7Xe6[cS1.#p#[rro@Y;rQ4N0V@R\uLUoa=!!4e+gM%)eW+u;Y2m;C`N6fIB:T7+IZ!uoO!Fb`qXbRrk2"WtbD'NSlPn)LmrFanMoID0\$h4'&O276f>df$hVmFo"uJ3DHbOMO3q&8#gRV;\d"alC'eD8"J#=\9Ib!!`Sd5Q:SHndA#:F`#0E+0Lnnmq;NgL7=5oClI61;N]/Vo1Em=CTmZVpr'UC:>l?-'KF`<<lg<ba_<Y1$;*j3b`Bg9b&_!88BKjBs'][WY-K<^>72!MF/Xo;p.\U(U/pap4+UYUltNW(/l4b>ZH-a64=9rEK(kf4U=jd%YqJDhSe?Fdj@4tu[]Q^Ak;9OHPE".hO;uC%<ZQQU"VWk3/!ST=)C4PQ&^GKaWYgGo`-7IWM!(I-k3od-?n,HTq!I%5M;4)r-ZKF0mr:2TD4d#Q1LpE,W/NNCC>\+uF_0fPU^]MW\eN9lV+CncJn*aY^u%uA7<Iut3QYE<Q3GqXj"(8(LDQ:HeGQTS#_d+V"23VhjbSPF=,mUk)8$"H$&,n6!0tX],G_^^W9l"@`T73]Amd5PrL0`t9A,)b+Mb0B+N4NDSVA9_&aG.hAr)4#HJ9<@P;ja6A$iX,9;9X.]nU49Kt1q=8oq./M\U@tlprL#pJ=/`:KeAJ/N.t45mcJES8rSD8-tAt"XsEk7Zo8Ma$$&5NGNe?Bs&`Bd*m9?cs+ll?kb$$TV[^I![3N4Z#8hoV;M$KraA(i&P/ql"[EP5X6lJqe8$Cklr?uNLLJ@^(:iM#@6<l,Od2_d:8PhNZQ[iN=rDYH,lt1LpXc><4G&jTHD$dickKE3n9(PO)q3SV&iY5ESM22b8d9OA9i4eJ8P*WZN24X0;\E)NeujN_qMRM5TU3HkmHc)A,p9#E$T1[4n"JoueWha5CJKdUK4u)]M)6YS:F]V\F!/S^%0N/raCXmec07eG\^X.e=k\VJXANG0R%QbZ\d&?V7I:2*8dCZ-hGmi1WU:BFqYD1;AmoqLn%/?2Fa,.Cda9s!'m/m4R)oI#)II1#+od*p6f+T</;Gh/lHm=5m@HuphuE$043De!4/AWq"]I)YN78;WZ,>PZ`3$V&o3`/8KH>eU%!FllkJ56gG35$HFQbbM>iL[A0mG:W]figN^6:"rSZKr66p`oHBut97,RE.O>R4>3&sK<gkgEM@WmnF;oD11NLnMI0k'.",e_=2hlnKKXOs5&\VSe*U_noH-!q^u^Q.if>0[;PBTi,f.IR%96J*<Y0j3)IPkJ^u7-cks63[XA0ps=*a5lgRn]+Yp8\-,E7M7f<Opc(\]0WdTBI##o,S0[S;o)D_M)buh]!5gkl<QZeugsdOtTS'9HalPSg?NHi?e:t2GJ^<+a1=!j]m#mJ:gn;%B)t[KQBg2Tm([>[?>20V_8b=V,*kailPVJ0^V\%u-8dH$)7YT^?iBN<J8Ah[Q7oRt$#u+-q7Bs2C>!tumTKH$miC7Z(dL<_JTI@W-#c+*Gd.@A8LZShlr82FR_ZYrtP@-2P^@c*kY,XaRe?J^&OWX1F8eFcYO045^jH^]FGMXbYK'>7uJ>83Gp_mj9m?*%1WHig$k'7%FE$f'\oWoMSibXNI7_KFWQLQFrQ5g7krZ+BOh!\l??(RfWh/p@=,!%\,=4q#f655!*c-d.7^9bNnJC0A#&%#;3ES`(u"57f-8>:<&6R+pY<<rddoM+2,]lSLd1i)@oANupc,RN6C`lS>eXM,&;]QG7YP:S*6G$b'GHPUpkZ^bQhOl@W,.,`EYL%A^F1pU:rSulH?'M"at(7m<o0@[SfDAb_][&>WQnLS7o^dUSYA2-;PnM(P[e9"3n%-A`AUEElRF)_pb!R+MPo*q"]TAt&Rg2_:@]"kTKFhoQP66&$gq3CIg/sbblc>7X3!WVD&%,#7]'-<NrI/NblEVT[?+M7D6K38`6IOpkA2hLK@2u\&RlUTbH-#o$>c2F`']X.[8jT[2pROo-X`(D--2[L;:@\0Eg[4`$nWM8K::>YWRp<\7Ra5YM17.H`?n;M$ZO3ZBBc^=[J16:]eB:r(MNT1-[VGdZTV'ih*3HT@"*hrX9hFX[#Ff@PF#^SW(5a;LX6al5ma4Rh]%4D%Xos+L%$?)kN;/=Lb)>MWV$$M;l-//=30Y1[nJ4b.B4*^H8s'ecJql)Rdb`"3I:m>2jK26"8FQCJ=a3bJ0#3QGAF@I>`_%hVE#dHFU>R4_B[3d@FTJH*L&iL",eIM+URAO'a?I5H`m3&N(DUHLA4I%8ab/[9`Am>KMBr1o>VeFAp,$6HEUA9`hUKmW+Ii)ksk^aW9j1T$q#:$53[YB\#GS9Uflt$]p$K7?NYJ<5Z:S<@86-D9;=CcM$(_&'1InKab.hKJj1&'nb=$r%Orj5e$jgIX^U[u3<31Hb)YhC->!D6=doF$6@3LlJ"8Nr>ca(&!+BY5uDBH$gaYW%r:Ko'`gRFb2pjKAE*X\_ie,u;gs)'62nlV<f%mICOO>fj#0U%A6ss*qf!@@-S1+Te[,$,+?:1lK;us1!UPqbnfA::6&\0#_&o1)tcWo#Eubcd^*Y?5YVI)>59a/<VXa,/\'#ejLD=l5>L+Go>J9#,SMrUY*p7#R%>dprm'WI!ttek5*WC7ihu"36LA6&YsY;rt;,IP/XJ!KjOH^<>`XrD@qTmq&\/cA5fNle&/b2`cZ6:>CmNDX6BKLk9_Re"!MTufWTeg*tEjpdA2c(T(6fCFE!D'?&QJMWK0"mQeGHDGi6B=pq/Oc"_:O2,G#2rH1"H5P,QfqGA+Js2U,.p.%W(\[,S3odG!U>^HoOC/H~>endstream
+endobj
+146 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3121
+>>
+stream
+Gau0EgQL=2&Ui84oNN.K"li&bGY0En2Gm)O/a]Q9W?`!A?qA-B@c/,3.H]r;H=d//dOo_ae$ZVbi`u>'])2+RU(BPOrNk,irV;Jf]nn.pl#&jc)PhKLT&/>;qW1`<GGZlo/Ft"0ndHnM&;3Ur7nX2P/5;iQ^R+17>a!sXC2bAW_I,rn0FHgi@S*c`.*+qPg3eN'q8_r^Z4%,=IH`5;rOsCM(Ep^#\[r`o_c<"_-e%9Q_W9dGKUg<_Ig"DpNue_3;m:-.>A3sNJ*"'Q7<oMjO,[?%<&=e%%T[\\a#,U56"KFm=5g%0O)$!5KBOf8r/pDrVRpdAp(-pY8ViNh8>7[89nI74D)s-s;s7t'23?I,WS#>Pr^jXl\-c9[7J`M7raR<:3i\bYd88A0Ujc2_4IIf6Di_RoN?SKX`d\SpQ@1>B$c7U])mS1PMi^="lj\k'j_'aK/(5A>pDo)Vp?\,P)Kn.^.p83nr[YAp(CSb-ZL,jD,'$,+^Z/]%IBAf)2OuD@W*U:'>1)`]S@Y720f&'S,XJ1?@]e9F\o6)l_#\&a<fWY<;o0?JPsra&:sjK%ZO'qLpdP0kj.\uHI+l*&KJncK[BGO?`m,XjgKFn#.e[^28SS0C<*P7_)1]+1]'><_W>.<FN2.kF<+En8"+TudpTuq2b&aM$SLE;[i*Ne/H5g>>:/rnmk>uG/dY^NF*)ED,:n%':GRuQC?-DEiF[a!Y;pD2fHTLL='\83XH)/R_(`gs-Kgf8h:QS^8"p8n=CpeSf8t7Z-k^%kHN>ptl:)14H415d2d977Y&q6h1f":um=1%K,8pN`BXnEMHVVgir5*ABQ8.1qSfjZWbJ#Kq!+dFs6%<W&piTbM2+%.-r&+T`:[i,bIhWdi^U9);A;+SRh,4H@&N4Fsgn&8J]#&:/bg<)nMWgG$"<BWnjg%DpBi@&ktF3j&,LJtmWYtp+3nN?M?W^!ZIT\*5s7u_'Gm9>.MapQYD%.!_`QH52/<"KTC&iUQ\hC2iGbV)j0ZWfi'Ff@4p_g(GIJQqjs'#tf]m>:qTd1Y;P$</@J%\oU'=J>G8:'R]lL+tVYPdV>u%m_f!1$aUFhOG.4W/5-0e`E$MCQuo;ObH1h^LSFJFrdViLHubg8Ve^BT\6G8.kHH*XYqf6`.!AEBX\:Rm&C:cr^'7dUi?C)o[CP=?I2AI^S2?GDDq[WHj=M]Z3/Rd@\)ce^po[LL!@7_2P&>-EimiWQb<N%f.(0FMolA#_2TjGU+@frR8Lj3-D6E?K4_S3'LK$u0[#WUMo'(Y#&db*3Z(gW!]5ZK@,$f9$"TK"T<V*,6)GVBr(sG+b:N`C"]]B(iBB[8V=.,/$Mg&>reCH&IK_rHbBQGV:C7F.N`YHhU5seL"ksNN3FI?rg[9]_DC8tE\njSJQ7^.LXP/.7MjCkK(@Akl`GiC$g5eIG&P4$l&jUpdIEo*`3IV@[7BY^J9Q2YM]GmY+qcl"A@lGcBgQ"0S)b\10I8`*8$@7(rI=5R=$q9TlOt/Z9N]N.+IOBmU?27ItEJ_\\!![DI`MRYE-+i:'=cR*d>^kEkBf@h-QU,Es>QcST2Dk;4Pl8Y+5%f=X&(&)Ojm%-U+*oq(ktAlp^PhTBY57uIq7()kq6::B\-_1<T8_"?Q[g2c%+>jOE*iZI%U.dEB5'De:0R'23:t[q&ZVYKC8/j=-rr."Or'QImpUOOe*I_RNa/kWcLdj]GSBDfWK;'YdL3$n.ih>+W(/P$UHLR=bu@B6m"ecnI47fgXW8n$XZq7s5Zr-\+Af%\ih>?O6cF^_BFT^3)it`Q=7S(%L-,k-V[?.E1,esFc^]lJ'B'W/^#r9t-sbR)jn[*>!Eiu(.#!9Z8<'ds*;SCp*"qG\L_^\o&sX>*1F=p8Ns(m`o"-Q9\C2?T#@?HOYNeBLP/`P?*h)lYCFu!%5Noo8UM&tD_P*2cr.J^AirsjWa-L&+%DYYh)Z0_MP2t5(-@Q"P_bJ?-o#2f]m,I+,g;,B-&]mBG7W[SZ=EDDsY</1JmN4gHO5.b_*dkCZ[mN[U;.J#HCR\XOC/cR/b7rYpMLZn4jXg#00$2g#QXQ'1QK^u'B1.\S7\)'Z4;JcWIa;PpDmG9$k8#d?,Cf%$+J18:1i@0t>0H=V-#;n!ZC0'dca=VD6[uSF#3;3^pt;OI\DKhSZ6?qmL`3V.7e[tW)[Y,?]E8&-r*RH9P$\_MaYR%E0g)>^7<_StVj>mto,&f<p<C\i@j/):#WL#.W&g_^dI2W@=+Tc)#mY_QkVTNr/4;UMY[4`r@d!GI99XkH@5lpW$i`u<otm"F43I@(Nqq?1brEdi)";3eH:"hI(pb4,Tr^j_KosCWB)B`\oFO-sG&"Y.c@$5OiJ.i-dT4^o?Oh@OLXuoZHEE9YPer\ti;K6jpm^O5j(%&^7?rU+H*<?WPj>@-b&,%0G#^Uob\TbV4"ZC2@g*e-Wle*hV]'ILQCi5q`I9@1*0t$S47$3*3P$gYcn,f`CXG1tlpQ'VB:-](V4e1*GTSX,8f'Y"XZAn#O-pmK2nbb'[p$.##N&!2@3]NS2P<c:?L^p#H`>`E',L`]npRp]0<Q&b)\?8\)]Ejm9)2T958iY/;Kg+oj'Ug(q]X#8qaa!@:S((c7t.l`G<%W@OaVLC_Na=onr@0P3J2sfFQr(h^gq'<,d2J?ShP/kC!H8IR(Mt=Mo^:A"r9X]e1E]eMGmfAE]s2:W8],V=t*p.kOMkkNq#sao@cCrEruOhpE[2!)rFd?]aOl^DQbr/ECbIq/1iBO,SV7)%3'.imKRgL^DX&Lj^l`&\o2u"6U]mI3f*XHgS&P&GB5u$ER(*E0[Hrh94qQ)N`SHd(JI89rCO3[V:d-m?"T;h/USRb01h3Wc6k=nh]\"%0$`]S4/_+0(+)>e7kclSmb>9tr/A\Z$XX=rYKOF.UqSI7RK(EG![3jA`U5qJB_MDZ^V@CoH[#)-M'5.t7uLqR6&K"eA>O:OM"A_iEaR=f0<.Y^T?DK"SFN;9#Q($r7dllRS*C3@"-OIKTqP`cg[/NB^a.@M[1^'@l?p^cMo!(u3d#8u?85bqY5Mra%p"aYCBNr]7J!uA%J27"7B<$kA'Wukfl-I_bHHUP;KsTrAea?-oQ"t2^%rhJKJ'k~>endstream
+endobj
+147 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2035
+>>
+stream
+Gau0DgN)%,&:O:Sm%^%I&V>3j-B4R9VsQIP17_10#De$Y=sUoaUh/`T]*h.dPut??W$C'(Ls+Z#Sm?l!LECF6ju's/.D3CU^jVTqJVPe0l#1Mq4o9WH2`&>SP1XD=R\dLq#FLj3S>X/Mr8CfFV4\W;\.KhVp/r0I[)T4rg6>*NpOmP?rVR,3>3&tWM[E/0(QVtbk?^'Wr!B6E0RZ@sI)+'g&n.65BV\%Xq)eisUg_&+I)]US`M?'m$7$[m(O;PH8JK(g5%ggjK_[.RP!7WG@>ZBrbmP1ik2rp"N'%fp1:K&']d+&BQ*b/11<N_sS-0mR*;D0"Z>cFN3s+dGB;^%+GqM!5aIWins%S:_n=ou;=jISIIhg@A)pjP\M#39,.@dlqQr5egA&e\D"[(%Y8B?c)"c0&.6>&M^!\[tR*/-U&mc(r3#`t_Aco6[.VF0<RZe-cDI2MIK'-pub-:'W5G5:+/loXA=DC?Z%#J"S11AD.<H83Q(3^H^,m8r5S'=n:n6+<(T#d^$MTo05=.MDTd;PMfYFA>+fAb@9!n_X[Z26h]f/(s#Wg1$G\/eOJQGbk"e*>-+$g2ul3<haD<WRfY%O&rQ#eCpRu)iJ)Ubb-Fhe4YS,os-tIZo"n"$mo#S2hAg4E;?`6(@?R?'&[K>Nb?^k!:^q32/V5Roh'o#_oqi5@>m<jXSC.PiI:ThWiFF*Wf_9!fI^)*[DYQ98e9eR?0G:^ed]W'MhMou5s_Q#YmZD9ff(F\&R/ur)jp<;69;_HgWJXbAsHPaq%9"Q$/]@n&U*`$`V]'#6e'P9"jI^7kQD)s<e\A6QlN!TpZ9(6AHsgK#\=)*A_nkqM],i!G.::2TQ(@0E=aRJp`6S'Lm.n=6o6D>0'gsi#,",t@KTl@loVk)3:h#uX&[R1cBW1A=.!):=3(R96.B`t-\MG<7K][ZWj6Wn]=!7V?f#1_+;WDlpc>U)dn*9BbsbXW7(t\d+-tq_K9'e"M_a`Z$rO&,fg4CDD*SGUd0aA[lQ)hRKUemX[XiSS/`DW;C1?QuW77P-*_!"I_FKcZ"rne=[gK1*d%te8C0t")1>U.KM#<GkZRtQ&bK9nPa'*.:JJRQBM;b9Lgkp![;f6E;258!k"&m@8\):&8eWsU7d"G.GjK)]>#UC>ArWn%Ed'@k/!D;cQZ\1r]G#rd!h2HH<:Lko#!^:bFACCZ\92D!0O^fe\[$]1_Hj<8#-8j.RV9:N8kon^Sfr=74`8GsjL4P7Q2koR>TK/-Ah\5D&'IF>Gb8l`s(;\::%/I\@oZWT'a0^F`W,7Ekq:r4_2)DC8.ASC/6N_[1FmY1r;1V`^_rS>J80I&VCMJgV;+9\Z2<^U$UMk"OF_X7W<$c88:j&M4Ot5#K,(i\rQ>5KhOj-m5'ke@,ErLlALrLc1q5cTkipY\@g60I)!fW.A!BpB,N&]V*5==P`ULR.!F9$;6._$LiIR_6C`HKlTECQ_sqf^>XA4D4Fqf^=*O*LBkLM+nk4Crn"1[]EG.Effsk^@e-I=4\pJQ_/#)`2;V0\`Op,969NbZ>J!.qMtZ_CR?F2AB?)(6^MB:1D^'c*aRVNMr+kA3dhjSUiV`;kTrCoGLatWZd>(dkh]Zfr/3j%:H&-7Or<tJp9O,N%:6p7>j'&'P<&m2Vut3.\jRn2XNNLf[@tWo)!;o'k)l+[6':#Qr7onarpc<N']mKB0cudEMnMRl8`F4UEd!Imm!nkq+'%`,B7q1/#4_P/c3a8@L54-SH$j_:Rfau_W9ARn;eY=02)=1#FE:)(R7Pj(F:\'cJB-3!@>TY?R>'41lZ@@@O@llSj"P90PqBt2Jn1mPW]7(<:':/%s1`:biCK3h-;+^15]TbC"`G=Xj5g0r-icM]t4,WUb)t%*lT#$&0E@D$N2+<ZdBLVlC?#]p?!;+h",`$>W!P49<N,53E'ZM&iS;McT[2@`pBcjl5Jr\F/,j]K5g2/^iA!]f%O>`N$ZePMqe*"F/>s28)*MOi1SIN8!05?GLM\mh[5?0FH@TB^b%R<-_nB6lsFu\)bC~>endstream
+endobj
+148 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1835
+>>
+stream
+GauHN9lo&I&A@sBi0\,r&3^@2]XEYYmPH^kX<)]Yclsa_VFUoeiqVDT!D51Z>G.^P*SI0@8*o4eJ;9t&'G5RepV,9&o_TWQXsg"Qc'O5U3(!5OdDu(%[gTdZ1Q#$\#`_lYTEbIa,S?j[@0SqQO[LA!\c>+)\';"F%9VbK`RZe;3m6u0Wi]E;Pa31jk(Q9MRHYg.U%pj?^UJ[,_!B?+V3q4?DlRd33KFaD'onZse@D3T2(H))4)GnCW/T+u?,9@kWZ+ZpQOaO?f;@9)f%%3_5P#*8<Rh1@[VMGBC\Xuhl4Kj^,GU1(c+e%0TEY8bLFZbCs4gP!GLLH9-a]t49H+rqapGu6,K^Zh-,NnUS47I_;,!cs>=+ClhM_SgfYg+N9.D)/0VINS0POn+qm_e#pk/InmQR./Jq,qQFI(lX@MSQ!Ab+9%HIILS!1`/%T4FQ@5j^-"KH9*%i.3=sN9Pit-Ijj=LE=BZ$lBf$\0'F[21OI61[&o&/5R(P3QkBn&g8agRBoS4FOD^=)P9%5P`V)@=e.JT1-TE4XTY9,btaa:H&O"g)V)s24"H,N<;,UQO<?IhS2gW9NP@FiG1t/:@O6;6-!E<Cri2:cIAFVgq_RFo>+02YS/fk8q>gr.m<%W%__Dgq;ehkHLCN"/FYlW:AlsjTZ%(_ln%;5f0],`l_Kj%Dp=WF>HI:$rACIm(H<WSKR8Z>(fKKi)f=8+/=!;NF.G&%`[+aU&C4Ip<5]@FS4@g=e,Z>?,OMYP]0OI:X\>/PQJp\HBpJ8m)7pVp93OkSN[+C+@jXYq1M6NbINpk,dp%nB"S%H$^aI0#P/A[Jmc4'>h;Sh'dR4ap/Z8!ATC)j#VB>C<hATV^.rI&X"75U<8W?>R;1T=WeeUoJ_3G0ku%T)<X=Gi@H.>'r_W`ZA(]t.J`C").dHuPr#),%If$1`fa@4LAj"KQ?]RGF`_4_r8NB!5@kXRE1=A@"=&C"tVeTCsE:KTDFH"g]id#K9YOp*pK/C/\310&("37o_0`h1!^fRY01FUHqmB;CmFQ)7Z).m7rJVVmIM&6VPL_5oNGOXJ;b:0GKAE][6].7?qIPOUumkFelj,Nl$W,PrsdFnR\cGdl"pQR4a6DJoWl?BElpK$A[(0-CUDdb6n38)G<<5SgL4HAMEYLE&LFePoD\._^?ZTHmFlkPRlPC-A&,K_LcZ;hsB>4ZW2$&V$gm_i+FO5gU#^ZJek.4PL8GBR-fI-:Sh[*DEt\tqsB4NWIg,+=tH'+#sObjH)+^H-SJQ1[Ad1r2pL^k"O3a#JOH,gZ.+\cs3E#>'/)!Gr<"(YUX^lY[f[S?-6nW`Vfp0mU?7U<M5Rtje;XY'3&[qL&Uq8>0%2SfgeDini(`pb!<.T-q[4B:-!?22Fij$9`K?hWl^o!EbG/-FgH>MV]k]%CNE9-O@FrlDr3.jKHFeEj&%[K:G"",-Fq&f.X+bh<f?hF<i8qkZTngU<BD\rh>Udi$>sf.7$C247L)tML.N`gCHap+OH#VB^_t"A'*ouT]53No2fG0a#fJW<*X"!kKCZo2.3:^M0Y_Ub[AbBlj<J3KUIGTUZ%ci3/oCKP<Z)G/s*;O&#dMiVb&`T7o\6!?$9=L:`(b,@;DJRj3,Z6]jq_i4?]FSl$`_O#!FT`AcX"8NXeG=^?n*IkKIJ;^\VsBiJp!ph60#X8W+VTMR\1$h]_&?g?=1M5@DZeY4a]C)C@>@&%A'"CL5GH3@4P2:fGg?5l_&c,QPD?i,^??,eX4RZC7t+!S2q+Z9FnICas#5ac=[otNl:p-Bq=4ic)+$X'_\6^U7QT4]j_Lb<K%PTWfRqM]p9R\>nK4R![Kl~>endstream
+endobj
+xref
+0 149
+0000000000 65535 f 
+0000000061 00000 n 
+0000000144 00000 n 
+0000000251 00000 n 
+0000000363 00000 n 
+0000000471 00000 n 
+0000000580 00000 n 
+0000000736 00000 n 
+0000000892 00000 n 
+0000001048 00000 n 
+0000001204 00000 n 
+0000001361 00000 n 
+0000001518 00000 n 
+0000001675 00000 n 
+0000001833 00000 n 
+0000002105 00000 n 
+0000002284 00000 n 
+0000002459 00000 n 
+0000002628 00000 n 
+0000002808 00000 n 
+0000003017 00000 n 
+0000003195 00000 n 
+0000003375 00000 n 
+0000003486 00000 n 
+0000003663 00000 n 
+0000003845 00000 n 
+0000004128 00000 n 
+0000004308 00000 n 
+0000004495 00000 n 
+0000004673 00000 n 
+0000004877 00000 n 
+0000005056 00000 n 
+0000005236 00000 n 
+0000005342 00000 n 
+0000005521 00000 n 
+0000005692 00000 n 
+0000005870 00000 n 
+0000006054 00000 n 
+0000006237 00000 n 
+0000006426 00000 n 
+0000006606 00000 n 
+0000006786 00000 n 
+0000006966 00000 n 
+0000007294 00000 n 
+0000007472 00000 n 
+0000007653 00000 n 
+0000007833 00000 n 
+0000008017 00000 n 
+0000008195 00000 n 
+0000008401 00000 n 
+0000008599 00000 n 
+0000008774 00000 n 
+0000008956 00000 n 
+0000009134 00000 n 
+0000009314 00000 n 
+0000009487 00000 n 
+0000009672 00000 n 
+0000009986 00000 n 
+0000010166 00000 n 
+0000010361 00000 n 
+0000010554 00000 n 
+0000010721 00000 n 
+0000010900 00000 n 
+0000011080 00000 n 
+0000011253 00000 n 
+0000011430 00000 n 
+0000011631 00000 n 
+0000011812 00000 n 
+0000011993 00000 n 
+0000012180 00000 n 
+0000012354 00000 n 
+0000012668 00000 n 
+0000012848 00000 n 
+0000013026 00000 n 
+0000013206 00000 n 
+0000013415 00000 n 
+0000013623 00000 n 
+0000013878 00000 n 
+0000014058 00000 n 
+0000014237 00000 n 
+0000014410 00000 n 
+0000014589 00000 n 
+0000014837 00000 n 
+0000015008 00000 n 
+0000015182 00000 n 
+0000015355 00000 n 
+0000015528 00000 n 
+0000015705 00000 n 
+0000015874 00000 n 
+0000016047 00000 n 
+0000016223 00000 n 
+0000016402 00000 n 
+0000016594 00000 n 
+0000016796 00000 n 
+0000016994 00000 n 
+0000017192 00000 n 
+0000017394 00000 n 
+0000017580 00000 n 
+0000017743 00000 n 
+0000017915 00000 n 
+0000018088 00000 n 
+0000018268 00000 n 
+0000018465 00000 n 
+0000018655 00000 n 
+0000018838 00000 n 
+0000019006 00000 n 
+0000019399 00000 n 
+0000019489 00000 n 
+0000019679 00000 n 
+0000019756 00000 n 
+0000019863 00000 n 
+0000020049 00000 n 
+0000020181 00000 n 
+0000020347 00000 n 
+0000020478 00000 n 
+0000020625 00000 n 
+0000020796 00000 n 
+0000020937 00000 n 
+0000021089 00000 n 
+0000021237 00000 n 
+0000021416 00000 n 
+0000021551 00000 n 
+0000021710 00000 n 
+0000021868 00000 n 
+0000022026 00000 n 
+0000022185 00000 n 
+0000022341 00000 n 
+0000022479 00000 n 
+0000022663 00000 n 
+0000022812 00000 n 
+0000022962 00000 n 
+0000023133 00000 n 
+0000023281 00000 n 
+0000023436 00000 n 
+0000023584 00000 n 
+0000023730 00000 n 
+0000023867 00000 n 
+0000024007 00000 n 
+0000024152 00000 n 
+0000024277 00000 n 
+0000024398 00000 n 
+0000024510 00000 n 
+0000025878 00000 n 
+0000028941 00000 n 
+0000032215 00000 n 
+0000035225 00000 n 
+0000038902 00000 n 
+0000042116 00000 n 
+0000044244 00000 n 
+trailer
+<<
+/ID 
+[<9c476a124bfe0dc5bc247f41210577d8><9c476a124bfe0dc5bc247f41210577d8>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 107 0 R
+/Root 106 0 R
+/Size 149
+>>
+startxref
+46172
+%%EOF

@@ -1,0 +1,10 @@
+{
+  "_comment": "The archive path is relative to the folder containing Project.",
+  "demo_zip": {
+    "relative_path": "Demo/LendingDesk.zip",
+    "sha256": "b4a4f9cb6e8b0bcc8580780bfbb31ff41da359099288e366f5e91194211ed6f0",
+    "bytes": 2078,
+    "files": 4,
+    "contents": "Two Python modules and two Markdown policies for a fictional lending desk. Browsable files beside the ZIP have identical contents."
+  }
+}

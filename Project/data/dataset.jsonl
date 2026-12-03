@@ -1,0 +1,748 @@
+{"prompt": "What does the function validate_user do?", "label": "code_to_doc" }
+{ "prompt": "Where is password reset logic implemented?", "label": "doc_to_code" }
+{ "prompt": "Explain the logic behind create_invoice()", "label": "code_to_doc" }
+{ "prompt": "Which part of the code handles file upload?", "label": "doc_to_code" }
+{ "prompt": "How does fetch_user_details work?", "label": "code_to_doc" }
+{ "prompt": "Where is the user's notification settings saved?", "label": "doc_to_code" }
+{ "prompt": "Which module handles user timezone auto-detection?", "label": "doc_to_code" }
+{ "prompt": "Where is the logic to refresh expired tokens?", "label": "doc_to_code" }
+{ "prompt": "Which class generates invoice receipts in PDF?", "label": "doc_to_code" }
+{ "prompt": "What code handles login throttling after failed attempts?", "label": "doc_to_code" }
+{ "prompt": "Where is the CSV import validator implemented?", "label": "doc_to_code" }
+{ "prompt": "Which controller initiates user onboarding?", "label": "doc_to_code" }
+{ "prompt": "What file defines scheduled email campaign triggers?", "label": "doc_to_code" }
+{ "prompt": "Where is API rate limiting configured?", "label": "doc_to_code" }
+{ "prompt": "Which handler sanitizes uploaded filenames?", "label": "doc_to_code" }
+{ "prompt": "Where does the code generate short links for content?", "label": "doc_to_code" }
+{ "prompt": "Which function handles post-purchase thank-you emails?", "label": "doc_to_code" }
+{ "prompt": "Where is the user activity heatmap generated?", "label": "doc_to_code" }
+{ "prompt": "Which backend job rotates system logs daily?", "label": "doc_to_code" }
+{ "prompt": "What file manages device trust recognition?", "label": "doc_to_code" }
+{ "prompt": "Where is multi-language support configured?", "label": "doc_to_code" }
+{ "prompt": "Which service handles JWT decoding and verification?", "label": "doc_to_code" }
+{ "prompt": "What component stores recently viewed items?", "label": "doc_to_code" }
+{ "prompt": "Where is the 'forgot username' logic implemented?", "label": "doc_to_code" }
+{ "prompt": "Which endpoint handles session regeneration after login?", "label": "doc_to_code" }
+{ "prompt": "Where does the system queue email verifications?", "label": "doc_to_code" }
+{ "prompt": "What code controls cookie expiration for GDPR compliance?", "label": "doc_to_code" }
+{ "prompt": "Which backend route logs notification delivery?", "label": "doc_to_code" }
+{ "prompt": "What file controls toggling user experiments or A/B tests?", "label": "doc_to_code" }
+{ "prompt": "Where is the profile URL slug generator defined?", "label": "doc_to_code" }
+{ "prompt": "What controller creates support chat transcripts?", "label": "doc_to_code" }
+{ "prompt": "Where is inactivity-based logout handled?", "label": "doc_to_code" }
+{ "prompt": "Which module verifies uploaded image dimensions?", "label": "doc_to_code" }
+{ "prompt": "What backend job archives weekly analytics?", "label": "doc_to_code" }
+{ "prompt": "Where is the guest checkout option toggled?", "label": "doc_to_code" }
+{ "prompt": "Which function parses and validates IBAN numbers?", "label": "doc_to_code" }
+{ "prompt": "Where is the logic for badge assignment stored?", "label": "doc_to_code" }
+{ "prompt": "What process clears user cache after password update?", "label": "doc_to_code" }
+{ "prompt": "Where is the code to retry failed API requests?", "label": "doc_to_code" }
+{ "prompt": "What part manages dynamic form rendering?", "label": "doc_to_code" }
+{ "prompt": "Which module handles password complexity enforcement?", "label": "doc_to_code" }
+{ "prompt": "Where is the user review approval workflow handled?", "label": "doc_to_code" }
+{ "prompt": "Which component tracks user search terms?", "label": "doc_to_code" }
+{ "prompt": "Where is the migration script for roles and permissions?", "label": "doc_to_code" }
+{ "prompt": "What handles theme switching across sessions?", "label": "doc_to_code" }
+{ "prompt": "What handles PDF generation in the system?", "label": "doc_to_code" }
+{"prompt": "How does remove_expired_sessions() behave?", "label": "code_to_doc"}
+{"prompt": "What is the purpose of rebuild_index_cache()?", "label": "code_to_doc"}
+{"prompt": "Explain the internal logic of detect_spam_reviews()", "label": "code_to_doc"}
+{"prompt": "What happens in clear_stale_locks()?", "label": "code_to_doc"}
+{"prompt": "How does generate_license_key() work?", "label": "code_to_doc"}
+{"prompt": "What does the validate_export_format() function do?", "label": "code_to_doc"}
+{"prompt": "Describe what revoke_user_access() does", "label": "code_to_doc"}
+{"prompt": "How is update_comment_thread() implemented?", "label": "code_to_doc"}
+{"prompt": "What steps are followed in cleanup_inactive_sessions()?", "label": "code_to_doc"}
+{"prompt": "Explain the logic inside compress_large_files()", "label": "code_to_doc"}
+{"prompt": "What does archive_user_history() accomplish?", "label": "code_to_doc"}
+{"prompt": "Describe what the log_geolocation_activity() function does", "label": "code_to_doc"}
+{"prompt": "What happens in calculate_conversion_rate()?", "label": "code_to_doc"}
+{"prompt": "How is refresh_token_cache() implemented?", "label": "code_to_doc"}
+{"prompt": "What does the function assign_roles_by_group() do?", "label": "code_to_doc"}
+{"prompt": "Describe the use of format_date_string()", "label": "code_to_doc"}
+{"prompt": "What logic does verify_recaptcha_response() use?", "label": "code_to_doc"}
+{"prompt": "What happens inside update_referral_leaderboard()?", "label": "code_to_doc"}
+{"prompt": "How does validate_import_template() function?", "label": "code_to_doc"}
+{"prompt": "Explain the purpose of mute_conversation_thread()", "label": "code_to_doc"}
+{"prompt": "How does clear_user_notifications() operate?", "label": "code_to_doc"}
+{"prompt": "What does refresh_user_badges() perform?", "label": "code_to_doc"}
+{"prompt": "Describe the logic in categorize_support_tickets()", "label": "code_to_doc"}
+{"prompt": "What does generate_email_summary() achieve?", "label": "code_to_doc"}
+{"prompt": "How is calculate_engagement_score() written?", "label": "code_to_doc"}
+{"prompt": "Explain the working of disable_user_tracking()", "label": "code_to_doc"}
+{"prompt": "What is the result of update_security_questions()?", "label": "code_to_doc"}
+{"prompt": "How does log_failed_payment_attempt() function?", "label": "code_to_doc"}
+{"prompt": "What logic is used in backup_user_preferences()?", "label": "code_to_doc"}
+{"prompt": "Describe what log_custom_event() performs", "label": "code_to_doc"}
+{"prompt": "How does the function set_cookie_preferences() behave?", "label": "code_to_doc"}
+{"prompt": "What happens in flag_sensitive_user_data()?", "label": "code_to_doc"}
+{"prompt": "What is the purpose of update_user_avatar_url()?", "label": "code_to_doc"}
+{"prompt": "How is attach_user_metadata() coded?", "label": "code_to_doc"}
+{"prompt": "What does store_user_feedback() execute?", "label": "code_to_doc"}
+{"prompt": "Explain the logic of import_csv_with_mapping()", "label": "code_to_doc"}
+{"prompt": "How does the function rebuild_user_feed() work?", "label": "code_to_doc"}
+{"prompt": "What happens in detect_user_timezone()?", "label": "code_to_doc"}
+{"prompt": "Describe the use of extract_video_thumbnail()", "label": "code_to_doc"}
+{"prompt": "What does enforce_session_timeout() do?", "label": "code_to_doc"}
+{"prompt": "What does authenticate_session_token() function do?", "label": "code_to_doc"}
+{"prompt": "Explain the logic of normalize_phone_number()", "label": "code_to_doc"}
+{"prompt": "How does parse_request_headers() work?", "label": "code_to_doc"}
+{"prompt": "What’s the role of render_user_dashboard()?", "label": "code_to_doc"}
+{"prompt": "What does the clean_cache() method accomplish?", "label": "code_to_doc"}
+{"prompt": "Can you explain handle_file_compression()?", "label": "code_to_doc"}
+{"prompt": "What is the logic inside delete_temp_data()?", "label": "code_to_doc"}
+{"prompt": "How does check_inventory_levels() work?", "label": "code_to_doc"}
+{"prompt": "What is the purpose of map_user_roles()?", "label": "code_to_doc"}
+{"prompt": "Describe the function of encrypt_password()", "label": "code_to_doc"}
+{"prompt": "How does schedule_daily_backup() operate?", "label": "code_to_doc"}
+{"prompt": "What does retry_failed_jobs() do?", "label": "code_to_doc"}
+{"prompt": "Explain process_checkout_form() logic", "label": "code_to_doc"}
+{"prompt": "How does the apply_discount_code() function behave?", "label": "code_to_doc"}
+{"prompt": "What happens in initialize_config()", "label": "code_to_doc"}
+{"prompt": "What is logout_user() responsible for?", "label": "code_to_doc"}
+{"prompt": "How is validate_json_payload() implemented?", "label": "code_to_doc"}
+{"prompt": "What's the use of format_user_address()?", "label": "code_to_doc"}
+{"prompt": "What does the get_order_summary() method return?", "label": "code_to_doc"}
+{"prompt": "What logic is used in hash_api_keys()?", "label": "code_to_doc"}
+{"prompt": "What does convert_timestamp() handle?", "label": "code_to_doc"}
+{"prompt": "What does send_confirmation_email() do?", "label": "code_to_doc"}
+{"prompt": "What’s the logic inside detect_language()?", "label": "code_to_doc"}
+{"prompt": "Describe the working of parse_user_agent()", "label": "code_to_doc"}
+{"prompt": "What is achieved by deduplicate_records()?", "label": "code_to_doc"}
+{"prompt": "How does the get_user_logs() function behave?", "label": "code_to_doc"}
+{"prompt": "What’s the purpose of validate_input_fields()?", "label": "code_to_doc"}
+{"prompt": "Explain the steps in fetch_latest_news()", "label": "code_to_doc"}
+{"prompt": "What does compute_user_score() calculate?", "label": "code_to_doc"}
+{"prompt": "What does rollback_transaction() function ensure?", "label": "code_to_doc"}
+{"prompt": "How is verify_email_code() structured?", "label": "code_to_doc"}
+{"prompt": "What is the role of migrate_user_data()?", "label": "code_to_doc"}
+{"prompt": "Describe the goal of sanitize_text_input()", "label": "code_to_doc"}
+{"prompt": "What is done in build_api_response()?", "label": "code_to_doc"}
+{"prompt": "What does close_all_connections() handle?", "label": "code_to_doc"}
+{"prompt": "Explain the usage of mark_notifications_read()", "label": "code_to_doc"}
+{"prompt": "How does get_transaction_history() behave?", "label": "code_to_doc"}
+{"prompt": "What does remove_unused_assets() do?", "label": "code_to_doc"}
+{"prompt": "Explain retry_connection_attempts()", "label": "code_to_doc"}
+{"prompt": "What logic is used in assign_default_roles()?", "label": "code_to_doc"}
+{"prompt": "What does update_subscription_status() do?", "label": "code_to_doc"}
+{"prompt": "How does the verify_payment_signature() function work?", "label": "code_to_doc"}
+{"prompt": "What does check_user_permissions() validate?", "label": "code_to_doc"}
+{"prompt": "What is the job of extract_keywords()?", "label": "code_to_doc"}
+{"prompt": "Explain what happens in refresh_auth_token()", "label": "code_to_doc"}
+{"prompt": "What is the purpose of flag_inactive_accounts()?", "label": "code_to_doc"}
+{"prompt": "Describe how generate_report_summary() works", "label": "code_to_doc"}
+{"prompt": "What happens in prepare_user_profile()", "label": "code_to_doc"}
+{"prompt": "What is implemented in setup_user_preferences()", "label": "code_to_doc"}
+{"prompt": "How does analyze_sentiment_scores() function?", "label": "code_to_doc"}
+{"prompt": "Where is user account deactivation handled?", "label": "doc_to_code"}
+{"prompt": "Which function handles search autocomplete?", "label": "doc_to_code"}
+{"prompt": "Where is the logic for image resizing written?", "label": "doc_to_code"}
+{"prompt": "Which module sends welcome emails?", "label": "doc_to_code"}
+{"prompt": "Where is login session management handled?", "label": "doc_to_code"}
+{"prompt": "Which function handles failed login attempts?", "label": "doc_to_code"}
+{"prompt": "Where is shopping cart item count updated?", "label": "doc_to_code"}
+{"prompt": "Where does the system handle user feedback submission?", "label": "doc_to_code"}
+{"prompt": "Which code handles PDF export?", "label": "doc_to_code"}
+{"prompt": "Where is webhook event processing implemented?", "label": "doc_to_code"}
+{"prompt": "Which class performs currency conversion?", "label": "doc_to_code"}
+{"prompt": "Where is profile image upload handled?", "label": "doc_to_code"}
+{"prompt": "Where does the logic for timeout detection live?", "label": "doc_to_code"}
+{"prompt": "Where is the OTP validation done?", "label": "doc_to_code"}
+{"prompt": "Which part of the system logs IP addresses?", "label": "doc_to_code"}
+{"prompt": "Where is the referral link logic implemented?", "label": "doc_to_code"}
+{"prompt": "Which function returns user notifications?", "label": "doc_to_code"}
+{"prompt": "Where is file download throttling handled?", "label": "doc_to_code"}
+{"prompt": "Which module tracks product views?", "label": "doc_to_code"}
+{"prompt": "Where is CSV import processing defined?", "label": "doc_to_code"}
+{"prompt": "Which function computes tax for purchases?", "label": "doc_to_code"}
+{"prompt": "Where is the audit log written?", "label": "doc_to_code"}
+{"prompt": "Which component handles zip code validation?", "label": "doc_to_code"}
+{"prompt": "Where is the password history enforced?", "label": "doc_to_code"}
+{"prompt": "Which handler logs failed payment attempts?", "label": "doc_to_code"}
+{"prompt": "Where does email bounce tracking occur?", "label": "doc_to_code"}
+{"prompt": "Which code block manages user roles?", "label": "doc_to_code"}
+{"prompt": "Where is browser compatibility checked?", "label": "doc_to_code"}
+{"prompt": "Which part of the code adds watermark to images?", "label": "doc_to_code"}
+{"prompt": "Where does the background job scheduler run?", "label": "doc_to_code"}
+{"prompt": "Where is external API timeout managed?", "label": "doc_to_code"}
+{"prompt": "Which method generates access tokens?", "label": "doc_to_code"}
+{"prompt": "Where is data pagination handled?", "label": "doc_to_code"}
+{"prompt": "Which utility parses URL parameters?", "label": "doc_to_code"}
+{"prompt": "Where is subscription expiration checked?", "label": "doc_to_code"}
+{"prompt": "Which function archives user records?", "label": "doc_to_code"}
+{"prompt": "Where is the invoice PDF generator located?", "label": "doc_to_code"}
+{"prompt": "Which component filters spam messages?", "label": "doc_to_code"}
+{"prompt": "Where is CORS header configuration implemented?", "label": "doc_to_code"}
+{"prompt": "Where is server-side input validation done?", "label": "doc_to_code"}
+{"prompt": "Which script syncs user data to CRM?", "label": "doc_to_code"}
+{"prompt": "Where is timezone conversion logic written?", "label": "doc_to_code"}
+{"prompt": "Which method calculates loyalty rewards?", "label": "doc_to_code"}
+{"prompt": "Where is the logic for mobile device detection?", "label": "doc_to_code"}
+{"prompt": "Which function verifies uploaded document types?", "label": "doc_to_code"}
+{"prompt": "Where does the session timeout trigger reside?", "label": "doc_to_code"}
+{"prompt": "Which part checks for double submission?", "label": "doc_to_code"}
+{"prompt": "Where is email token parsing done?", "label": "doc_to_code"}
+{ "prompt": "Where can I find logic related to user account deactivation?", "label": "doc_to_code" }
+{ "prompt": "Which file implements the profile picture upload feature?", "label": "doc_to_code" }
+{ "prompt": "What module processes JSON API requests?", "label": "doc_to_code" }
+{ "prompt": "Where is rate limiting handled in the backend?", "label": "doc_to_code" }
+{ "prompt": "Which controller logs failed login attempts?", "label": "doc_to_code" }
+{ "prompt": "What part of the backend manages audit trails?", "label": "doc_to_code" }
+{ "prompt": "Where does the code for exporting user data to Excel reside?", "label": "doc_to_code" }
+{ "prompt": "Where is the retry mechanism for failed payments implemented?", "label": "doc_to_code" }
+{ "prompt": "Which method updates the order status after payment confirmation?", "label": "doc_to_code" }
+{ "prompt": "Where is the function that synchronizes calendar events?", "label": "doc_to_code" }
+{ "prompt": "What file stores the configuration for third-party login providers?", "label": "doc_to_code" }
+{ "prompt": "Where is the automatic logout on inactivity coded?", "label": "doc_to_code" }
+{ "prompt": "Where can I find the logic for user role assignment?", "label": "doc_to_code" }
+{ "prompt": "Which part of the code archives deleted records?", "label": "doc_to_code" }
+{ "prompt": "What does reindex_search_data() accomplish?", "label": "code_to_doc" }
+{ "prompt": "Describe what the rotate_api_keys() function does", "label": "code_to_doc" }
+{ "prompt": "What happens inside handle_sms_webhook()?", "label": "code_to_doc" }
+{ "prompt": "How does generate_access_logs() behave?", "label": "code_to_doc" }
+{ "prompt": "What is the logic in calculate_discounted_total()?", "label": "code_to_doc" }
+{ "prompt": "How does the function remove_broken_links() operate?", "label": "code_to_doc" }
+{ "prompt": "What is handled in create_invitation_token()?", "label": "code_to_doc" }
+{ "prompt": "Explain the use of log_api_error() function", "label": "code_to_doc" }
+{ "prompt": "How is normalize_address_fields() implemented?", "label": "code_to_doc" }
+{ "prompt": "What does update_order_status_to_delivered() do?", "label": "code_to_doc" }
+{ "prompt": "What logic does compute_file_checksum() use?", "label": "code_to_doc" }
+{ "prompt": "Describe the role of tag_user_segments()", "label": "code_to_doc" }
+{ "prompt": "What is the output of convert_markdown_to_html()?", "label": "code_to_doc" }
+{ "prompt": "How does the handle_timezone_conversion() method behave?", "label": "code_to_doc" }
+{ "prompt": "What logic is implemented in get_recent_activity_feed()?", "label": "code_to_doc" }
+{ "prompt": "Describe what happens in sync_inventory_data()", "label": "code_to_doc" }
+{ "prompt": "What is handled by the flag_duplicate_entries() function?", "label": "code_to_doc" }
+{ "prompt": "How does process_webhook_payload() work?", "label": "code_to_doc" }
+{ "prompt": "What logic is used in anonymize_user_data()?", "label": "code_to_doc" }
+{ "prompt": "How is resend_invitation_email() implemented?", "label": "code_to_doc" }
+{ "prompt": "What does auto_assign_support_tickets() accomplish?", "label": "code_to_doc" }
+{ "prompt": "Where is email verification handled in the codebase?", "label": "doc_to_code" }
+{ "prompt": "Which module stores the encryption algorithms?", "label": "doc_to_code" }
+{ "prompt": "Show me the logic that deletes expired tokens", "label": "doc_to_code" }
+{ "prompt": "Where is the billing cycle calculation implemented?", "label": "doc_to_code" }
+{ "prompt": "What file handles admin dashboard routing?", "label": "doc_to_code" }
+{ "prompt": "Where can I locate the function that logs out users?", "label": "doc_to_code" }
+{ "prompt": "Which component updates project deadlines?", "label": "doc_to_code" }
+{ "prompt": "Which backend service manages coupon codes?", "label": "doc_to_code" }
+{ "prompt": "Where is the schema for event invitations defined?", "label": "doc_to_code" }
+{ "prompt": "What class transforms raw data for charts?", "label": "doc_to_code" }
+{ "prompt": "What does the filter_spam_emails() function do?", "label": "code_to_doc" }
+{ "prompt": "Explain how the get_trending_topics() function works", "label": "code_to_doc" }
+{ "prompt": "How does the function backup_database() operate?", "label": "code_to_doc" }
+{ "prompt": "What happens inside generate_sitemap()?", "label": "code_to_doc" }
+{ "prompt": "Describe the responsibilities of manage_session_token()", "label": "code_to_doc" }
+{ "prompt": "How does the cleanup_orphaned_records() method function?", "label": "code_to_doc" }
+{ "prompt": "Explain the steps in register_device()", "label": "code_to_doc" }
+{ "prompt": "What logic is implemented in enforce_password_policy()?", "label": "code_to_doc" }
+{ "prompt": "How does the method analyze_feedback_comments() work?", "label": "code_to_doc" }
+{ "prompt": "What task does archive_logs_older_than_year() accomplish?", "label": "code_to_doc" }
+{"prompt": "What is the purpose of the clear_cache() function?", "label": "code_to_doc"}
+{"prompt": "Explain what reset_user_preferences() is doing.", "label": "code_to_doc"}
+{"prompt": "How does generate_api_key() work internally?", "label": "code_to_doc"}
+{"prompt": "What does parse_user_agent_string() achieve?", "label": "code_to_doc"}
+{"prompt": "Can you explain the logic inside check_permission_grant()?", "label": "code_to_doc"}
+{"prompt": "How is get_device_location() implemented?", "label": "code_to_doc"}
+{"prompt": "What is the function of initialize_payment_gateway()?", "label": "code_to_doc"}
+{"prompt": "What does assign_task_priority() handle?", "label": "code_to_doc"}
+{"prompt": "How does the send_bulk_notifications() function behave?", "label": "code_to_doc"}
+{"prompt": "Explain the role of validate_form_input()", "label": "code_to_doc"}
+{"prompt": "What logic is used in sanitize_filename()?", "label": "code_to_doc"}
+{"prompt": "Describe the behavior of log_request_latency()", "label": "code_to_doc"}
+{"prompt": "What happens inside purge_temp_files()?", "label": "code_to_doc"}
+{"prompt": "How does extract_zip_file() work?", "label": "code_to_doc"}
+{"prompt": "Explain what the build_navigation_menu() method does", "label": "code_to_doc"}
+{"prompt": "What is being done inside verify_mobile_number()?", "label": "code_to_doc"}
+{"prompt": "What is the purpose of assign_role_to_user()?", "label": "code_to_doc"}
+{"prompt": "What does record_analytics_event() do?", "label": "code_to_doc"}
+{"prompt": "What does detect_language_from_text() accomplish?", "label": "code_to_doc"}
+{"prompt": "How does convert_image_to_base64() function work?", "label": "code_to_doc"}
+{"prompt": "Where is the user ban logic located in the system?", "label": "doc_to_code"}
+{"prompt": "Which service handles background email sending?", "label": "doc_to_code"}
+{"prompt": "Where can I find the code for mobile number verification?", "label": "doc_to_code"}
+{"prompt": "What module processes RSS feed imports?", "label": "doc_to_code"}
+{"prompt": "Which part of the codebase sets the application theme?", "label": "doc_to_code"}
+{"prompt": "Where is the timeout for login sessions implemented?", "label": "doc_to_code"}
+{"prompt": "Show me the logic that sets default language settings", "label": "doc_to_code"}
+{"prompt": "Where is the code that manages cookie consent banners?", "label": "doc_to_code"}
+{"prompt": "Which class handles access token refreshing?", "label": "doc_to_code"}
+{"prompt": "Where is the logic to render 404 error pages?", "label": "doc_to_code"}
+{"prompt": "What function updates the app's privacy policy content?", "label": "doc_to_code"}
+{"prompt": "Which endpoint is responsible for contact form submissions?", "label": "doc_to_code"}
+{"prompt": "Where is the IP blocking mechanism coded?", "label": "doc_to_code"}
+{"prompt": "Which backend handler manages file compression?", "label": "doc_to_code"}
+{"prompt": "Where is the audit log retention period configured?", "label": "doc_to_code"}
+{"prompt": "What part of the code triggers Slack notifications?", "label": "doc_to_code"}
+{"prompt": "Where can I find the logic for subscription renewal?", "label": "doc_to_code"}
+{"prompt": "Which job handles database backup scheduling?", "label": "doc_to_code"}
+{"prompt": "Where is the export as PDF option implemented?", "label": "doc_to_code"}
+{"prompt": "Show me the logic for sending referral invitations", "label": "doc_to_code"}
+{"prompt": "What is handled in the log_failed_payments() method?", "label": "code_to_doc"}
+{"prompt": "Explain what sanitize_html_input() is designed to do", "label": "code_to_doc"}
+{"prompt": "What does the update_profile_picture() function do?", "label": "code_to_doc"}
+{"prompt": "Describe the logic behind verify_captcha_response()", "label": "code_to_doc"}
+{"prompt": "How does the process_file_upload() method operate?", "label": "code_to_doc"}
+{"prompt": "What is the function of get_weekly_metrics()?", "label": "code_to_doc"}
+{"prompt": "How is the validate_credit_card() function structured?", "label": "code_to_doc"}
+{"prompt": "What happens inside reassign_support_tickets()?", "label": "code_to_doc"}
+{"prompt": "Explain the purpose of mark_notifications_read()", "label": "code_to_doc"}
+{"prompt": "How does the encode_video_to_mp4() function behave?", "label": "code_to_doc"}
+{"prompt": "What is the task of the cleanup_temp_users() script?", "label": "code_to_doc"}
+{"prompt": "What does send_onboarding_email() handle?", "label": "code_to_doc"}
+{"prompt": "Describe the logic in calculate_estimated_delivery()", "label": "code_to_doc"}
+{"prompt": "What does the detect_spam_keywords() function perform?", "label": "code_to_doc"}
+{"prompt": "Explain what compress_uploaded_images() does", "label": "code_to_doc"}
+{"prompt": "How does assign_reviewers_to_submissions() work?", "label": "code_to_doc"}
+{"prompt": "What logic is implemented in download_invoice_pdf()?", "label": "code_to_doc"}
+{"prompt": "What does process_payment_webhook() accomplish?", "label": "code_to_doc"}
+{"prompt": "How is the mark_attendance() function implemented?", "label": "code_to_doc"}
+{"prompt": "Explain the use of update_lead_score()", "label": "code_to_doc"}
+{"prompt": "What happens inside transform_geo_data()?", "label": "code_to_doc"}
+{"prompt": "Describe how verify_password_reset_token() functions", "label": "code_to_doc"}
+{"prompt": "What does export_customer_feedback() generate?", "label": "code_to_doc"}
+{"prompt": "How is reset_user_session() handled?", "label": "code_to_doc"}
+{"prompt": "What purpose does the queue_background_task() serve?", "label": "code_to_doc"}
+{"prompt": "Explain the use of init_websocket_server()", "label": "code_to_doc"}
+{"prompt": "What happens inside get_user_timezone()?", "label": "code_to_doc"}
+{"prompt": "Describe the logic of generate_email_digest()", "label": "code_to_doc"}
+{"prompt": "What does validate_shipping_address() verify?", "label": "code_to_doc"}
+{"prompt": "How does archive_inactive_projects() work?", "label": "code_to_doc"}
+{"prompt": "What is the function of assign_moderator_permissions()?", "label": "code_to_doc"}
+{"prompt": "How is create_temp_auth_token() handled?", "label": "code_to_doc"}
+{"prompt": "Describe what detect_device_type() performs", "label": "code_to_doc"}
+{"prompt": "What happens inside notify_team_members()?", "label": "code_to_doc"}
+{"prompt": "Explain how sync_remote_database() functions", "label": "code_to_doc"}
+{"prompt": "What does set_reminder_notification() do?", "label": "code_to_doc"}
+{"prompt": "What is the logic in get_traffic_by_region()?", "label": "code_to_doc"}
+{"prompt": "Describe how enforce_mfa_policy() is written", "label": "code_to_doc"}
+{"prompt": "How is upload_audio_recording() structured?", "label": "code_to_doc"}
+{"prompt": "What does check_for_new_updates() trigger?", "label": "code_to_doc"}
+{"prompt": "How does update_user_bio() behave?", "label": "code_to_doc"}
+{"prompt": "Explain what refresh_user_token() performs", "label": "code_to_doc"}
+{"prompt": "Describe the purpose of assign_tags_to_post()", "label": "code_to_doc"}
+{"prompt": "What does extract_thumbnail_from_video() handle?", "label": "code_to_doc"}
+{"prompt": "How is update_user_preferences() implemented?", "label": "code_to_doc"}
+{"prompt": "What does remove_user_from_group() do?", "label": "code_to_doc"}
+{"prompt": "Explain the logic in create_guest_user()", "label": "code_to_doc"}
+{"prompt": "What happens inside expire_unused_coupons()?", "label": "code_to_doc"}
+{"prompt": "What does the log_failed_otp_attempts() function do?", "label": "code_to_doc"}
+{"prompt": "What is handled in the log_failed_payments() method?", "label": "code_to_doc"}
+{"prompt": "Explain what sanitize_html_input() is designed to do", "label": "code_to_doc"}
+{"prompt": "What does the update_profile_picture() function do?", "label": "code_to_doc"}
+{"prompt": "Describe the logic behind verify_captcha_response()", "label": "code_to_doc"}
+{"prompt": "How does the process_file_upload() method operate?", "label": "code_to_doc"}
+{"prompt": "What is the function of get_weekly_metrics()?", "label": "code_to_doc"}
+{"prompt": "How is the validate_credit_card() function structured?", "label": "code_to_doc"}
+{"prompt": "What happens inside reassign_support_tickets()?", "label": "code_to_doc"}
+{"prompt": "Explain the purpose of mark_notifications_read()", "label": "code_to_doc"}
+{"prompt": "How does the encode_video_to_mp4() function behave?", "label": "code_to_doc"}
+{"prompt": "What is the task of the cleanup_temp_users() script?", "label": "code_to_doc"}
+{"prompt": "What does send_onboarding_email() handle?", "label": "code_to_doc"}
+{"prompt": "Describe the logic in calculate_estimated_delivery()", "label": "code_to_doc"}
+{"prompt": "What does the detect_spam_keywords() function perform?", "label": "code_to_doc"}
+{"prompt": "Explain what compress_uploaded_images() does", "label": "code_to_doc"}
+{"prompt": "How does assign_reviewers_to_submissions() work?", "label": "code_to_doc"}
+{"prompt": "What logic is implemented in download_invoice_pdf()?", "label": "code_to_doc"}
+{"prompt": "What does process_payment_webhook() accomplish?", "label": "code_to_doc"}
+{"prompt": "How is the mark_attendance() function implemented?", "label": "code_to_doc"}
+{"prompt": "Explain the use of update_lead_score()", "label": "code_to_doc"}
+{"prompt": "What happens inside transform_geo_data()?", "label": "code_to_doc"}
+{"prompt": "Describe how verify_password_reset_token() functions", "label": "code_to_doc"}
+{"prompt": "What does export_customer_feedback() generate?", "label": "code_to_doc"}
+{"prompt": "How is reset_user_session() handled?", "label": "code_to_doc"}
+{"prompt": "What purpose does the queue_background_task() serve?", "label": "code_to_doc"}
+{"prompt": "Explain the use of init_websocket_server()", "label": "code_to_doc"}
+{"prompt": "What happens inside get_user_timezone()?", "label": "code_to_doc"}
+{"prompt": "Describe the logic of generate_email_digest()", "label": "code_to_doc"}
+{"prompt": "What does validate_shipping_address() verify?", "label": "code_to_doc"}
+{"prompt": "How does archive_inactive_projects() work?", "label": "code_to_doc"}
+{"prompt": "What is the function of assign_moderator_permissions()?", "label": "code_to_doc"}
+{"prompt": "How is create_temp_auth_token() handled?", "label": "code_to_doc"}
+{"prompt": "Describe what detect_device_type() performs", "label": "code_to_doc"}
+{"prompt": "What happens inside notify_team_members()?", "label": "code_to_doc"}
+{"prompt": "Explain how sync_remote_database() functions", "label": "code_to_doc"}
+{"prompt": "What does set_reminder_notification() do?", "label": "code_to_doc"}
+{"prompt": "What is the logic in get_traffic_by_region()?", "label": "code_to_doc"}
+{"prompt": "Describe how enforce_mfa_policy() is written", "label": "code_to_doc"}
+{"prompt": "How is upload_audio_recording() structured?", "label": "code_to_doc"}
+{"prompt": "What does check_for_new_updates() trigger?", "label": "code_to_doc"}
+{"prompt": "How does update_user_bio() behave?", "label": "code_to_doc"}
+{"prompt": "Explain what refresh_user_token() performs", "label": "code_to_doc"}
+{"prompt": "Describe the purpose of assign_tags_to_post()", "label": "code_to_doc"}
+{"prompt": "What does extract_thumbnail_from_video() handle?", "label": "code_to_doc"}
+{"prompt": "How is update_user_preferences() implemented?", "label": "code_to_doc"}
+{"prompt": "What does remove_user_from_group() do?", "label": "code_to_doc"}
+{"prompt": "Explain the logic in create_guest_user()", "label": "code_to_doc"}
+{"prompt": "What happens inside expire_unused_coupons()?", "label": "code_to_doc"}
+{"prompt": "What does the log_failed_otp_attempts() function do?", "label": "code_to_doc"}
+{"prompt": "Where is the code that blocks access from blacklisted IPs?", "label": "doc_to_code"}
+{"prompt": "Which function is responsible for exporting user analytics?", "label": "doc_to_code"}
+{"prompt": "Where is the retry mechanism for webhook delivery implemented?", "label": "doc_to_code"}
+{"prompt": "Which service logs out users from all sessions?", "label": "doc_to_code"}
+{"prompt": "Where is the dark mode setting stored in the UI code?", "label": "doc_to_code"}
+{"prompt": "Which method handles timezone adjustment in reports?", "label": "doc_to_code"}
+{"prompt": "Where can I find the file upload progress tracker logic?", "label": "doc_to_code"}
+{"prompt": "Which controller handles user subscription upgrades?", "label": "doc_to_code"}
+{"prompt": "Where is the logic for sending email digests located?", "label": "doc_to_code"}
+{"prompt": "Which backend script processes mobile push tokens?", "label": "doc_to_code"}
+{"prompt": "Where is the device fingerprinting code implemented?", "label": "doc_to_code"}
+{"prompt": "What part of the code handles invalid login attempt limits?", "label": "doc_to_code"}
+{"prompt": "Which component applies content moderation filters?", "label": "doc_to_code"}
+{"prompt": "Where is the reminder scheduling logic implemented?", "label": "doc_to_code"}
+{"prompt": "What module logs API response latency?", "label": "doc_to_code"}
+{"prompt": "Where does the code update message read status?", "label": "doc_to_code"}
+{"prompt": "Which job clears abandoned shopping carts?", "label": "doc_to_code"}
+{"prompt": "Where is code for converting timestamps to local time?", "label": "doc_to_code"}
+{"prompt": "Which endpoint returns the dashboard KPIs?", "label": "doc_to_code"}
+{"prompt": "Where is the function to remove expired tokens?", "label": "doc_to_code"}
+{"prompt": "Which handler processes referral signups?", "label": "doc_to_code"}
+{"prompt": "Where is the workflow that generates transaction receipts?", "label": "doc_to_code"}
+{"prompt": "Which module calculates bandwidth usage per user?", "label": "doc_to_code"}
+{"prompt": "Where is the image resizing logic located?", "label": "doc_to_code"}
+{"prompt": "What class manages project collaborator permissions?", "label": "doc_to_code"}
+{"prompt": "Where is the token revocation implemented?", "label": "doc_to_code"}
+{"prompt": "Which script sends weekly usage summaries?", "label": "doc_to_code"}
+{"prompt": "Where is the logic for dynamically loading feature flags?", "label": "doc_to_code"}
+{"prompt": "What file handles scheduled backup routines?", "label": "doc_to_code"}
+{"prompt": "Where is the IP whitelist logic configured?", "label": "doc_to_code"}
+{"prompt": "What controller generates PDF invoices?", "label": "doc_to_code"}
+{"prompt": "Where can I find the logic that assigns onboarding steps?", "label": "doc_to_code"}
+{"prompt": "Which utility is responsible for URL shortening?", "label": "doc_to_code"}
+{"prompt": "Where is the CSV import validator defined?", "label": "doc_to_code"}
+{"prompt": "What part of the codebase formats user display names?", "label": "doc_to_code"}
+{"prompt": "Which file contains logic for setting JWT expiry time?", "label": "doc_to_code"}
+{"prompt": "Where is the customer segmentation rule engine?", "label": "doc_to_code"}
+{"prompt": "Where is the logic for downloading user data archive?", "label": "doc_to_code"}
+{"prompt": "Which script syncs new users with CRM system?", "label": "doc_to_code"}
+{"prompt": "Where is the method for confirming email change?", "label": "doc_to_code"}
+{"prompt": "What backend service handles live chat routing?", "label": "doc_to_code"}
+{"prompt": "Where is the job that updates product stock levels?", "label": "doc_to_code"}
+{"prompt": "Which handler purges old notification logs?", "label": "doc_to_code"}
+{"prompt": "Where is the cache invalidation for profile edits?", "label": "doc_to_code"}
+{"prompt": "Which route allows revoking all user sessions?", "label": "doc_to_code"}
+{"prompt": "What code is triggered after referral code activation?", "label": "doc_to_code"}
+{"prompt": "Where is the bulk CSV export logic implemented?", "label": "doc_to_code"}
+{"prompt": "Which module stores A/B testing results?", "label": "doc_to_code"}
+{"prompt": "What part of the backend handles monthly invoices?", "label": "doc_to_code"}
+{"prompt": "What does check_user_eligibility() evaluate?", "label": "code_to_doc"}
+{"prompt": "How does create_api_rate_limit() function?", "label": "code_to_doc"}
+{"prompt": "What happens in remove_stale_sessions()?", "label": "code_to_doc"}
+{"prompt": "Describe the logic inside auto_save_drafts()", "label": "code_to_doc"}
+{"prompt": "What does the log_transaction_event() function handle?", "label": "code_to_doc"}
+{"prompt": "How is get_trending_topics() implemented?", "label": "code_to_doc"}
+{"prompt": "Explain what update_notification_settings() does", "label": "code_to_doc"}
+{"prompt": "How does validate_email_template() work?", "label": "code_to_doc"}
+{"prompt": "What is the behavior of detect_browser_locale()?", "label": "code_to_doc"}
+{"prompt": "Describe the logic in set_auto_reply_message()", "label": "code_to_doc"}
+{"prompt": "What does the archive_support_chat() function do?", "label": "code_to_doc"}
+{"prompt": "Explain how export_product_catalog() works", "label": "code_to_doc"}
+{"prompt": "What is handled in update_payment_status()?", "label": "code_to_doc"}
+{"prompt": "Describe how sync_user_contacts() operates", "label": "code_to_doc"}
+{"prompt": "What does get_user_preferences() return?", "label": "code_to_doc"}
+{"prompt": "How is send_sms_alert() implemented?", "label": "code_to_doc"}
+{"prompt": "What does reset_application_state() perform?", "label": "code_to_doc"}
+{"prompt": "Describe the behavior of get_file_metadata()", "label": "code_to_doc"}
+{"prompt": "What happens inside anonymize_user_data()?", "label": "code_to_doc"}
+{"prompt": "What is the role of enrich_search_results()?", "label": "code_to_doc"}
+{"prompt": "Explain the logic in store_consent_response()", "label": "code_to_doc"}
+{"prompt": "How does the generate_sitemap_xml() function behave?", "label": "code_to_doc"}
+{"prompt": "What does retry_failed_jobs() handle?", "label": "code_to_doc"}
+{"prompt": "Describe the purpose of get_user_achievements()", "label": "code_to_doc"}
+{"prompt": "What is done in verify_user_identity()?", "label": "code_to_doc"}
+{"prompt": "How does send_feedback_request() function?", "label": "code_to_doc"}
+{"prompt": "What happens inside generate_password_reset_link()?", "label": "code_to_doc"}
+{"prompt": "Explain the behavior of toggle_maintenance_mode()", "label": "code_to_doc"}
+{"prompt": "What does purge_old_logs() remove?", "label": "code_to_doc"}
+{"prompt": "How is get_daily_sales_report() structured?", "label": "code_to_doc"}
+{"prompt": "What does remove_unused_assets() do?", "label": "code_to_doc"}
+{"prompt": "Explain what initialize_cache_layer() does", "label": "code_to_doc"}
+{"prompt": "Describe the purpose of build_user_timeline()", "label": "code_to_doc"}
+{"prompt": "What happens inside render_markdown_content()?", "label": "code_to_doc"}
+{"prompt": "How does check_api_token_validity() function?", "label": "code_to_doc"}
+{"prompt": "What is handled by trigger_data_migration()?", "label": "code_to_doc"}
+{"prompt": "How is notify_admins_of_incident() structured?", "label": "code_to_doc"}
+{"prompt": "What does the render_user_avatar() function do?", "label": "code_to_doc"}
+{"prompt": "Explain the behavior of classify_support_tickets()", "label": "code_to_doc"}
+{"prompt": "What happens in update_content_language()?", "label": "code_to_doc"}
+{"prompt": "How does delete_orphaned_records() operate?", "label": "code_to_doc"}
+{"prompt": "What does download_app_updates() handle?", "label": "code_to_doc"}
+{"prompt": "Describe how get_active_feature_flags() is implemented", "label": "code_to_doc"}
+{"prompt": "What does check_for_duplicate_entries() ensure?", "label": "code_to_doc"}
+{"prompt": "What is the role of initialize_user_workspace()?", "label": "code_to_doc"}
+{"prompt": "Explain the logic inside submit_support_ticket()", "label": "code_to_doc"}
+{"prompt": "What happens inside approve_content_submission()?", "label": "code_to_doc"}
+{"prompt": "Describe the purpose of validate_signup_form()", "label": "code_to_doc"}
+{"prompt": "How does trigger_auto_backup() behave?", "label": "code_to_doc"}
+{"prompt": "What does summarize_chat_history() produce?", "label": "code_to_doc"}
+{"prompt": "Where is the module for chatbot language detection?", "label": "doc_to_code"}
+{"prompt": "What code updates user roles after login?", "label": "doc_to_code"}
+{"prompt": "Which method generates monthly usage analytics?", "label": "doc_to_code"}
+{"prompt": "Where is the logic for sending group invites?", "label": "doc_to_code"}
+{"prompt": "Where can I find the script that revokes admin privileges?", "label": "doc_to_code"}
+{"prompt": "What function updates email delivery statuses?", "label": "doc_to_code"}
+{"prompt": "Where is the module that compresses images for upload?", "label": "doc_to_code"}
+{"prompt": "Which handler clears system alerts after review?", "label": "doc_to_code"}
+{"prompt": "What file is responsible for auto-scheduling webinars?", "label": "doc_to_code"}
+{"prompt": "Where is the code for checking app version compatibility?", "label": "doc_to_code"}
+{"prompt": "Which script generates default user dashboards?", "label": "doc_to_code"}
+{"prompt": "Where is the logic for login attempt throttling?", "label": "doc_to_code"}
+{"prompt": "What code populates the 'What's New' section?", "label": "doc_to_code"}
+{"prompt": "Where is the implementation for metadata extraction?", "label": "doc_to_code"}
+{"prompt": "Which job performs cleanup of temporary media?", "label": "doc_to_code"}
+{"prompt": "What file stores rate limiting rules for APIs?", "label": "doc_to_code"}
+{"prompt": "Where is the error-report forwarding mechanism coded?", "label": "doc_to_code"}
+{"prompt": "Which endpoint clears browsing history?", "label": "doc_to_code"}
+{"prompt": "Where is the dynamic pricing algorithm implemented?", "label": "doc_to_code"}
+{"prompt": "What script generates notification summaries?", "label": "doc_to_code"}
+{"prompt": "Where is the function to detect first-time users?", "label": "doc_to_code"}
+{"prompt": "Which file contains timezone normalization logic?", "label": "doc_to_code"}
+{"prompt": "Where is the webhook listener for customer events?", "label": "doc_to_code"}
+{"prompt": "Which handler manages review flagging by users?", "label": "doc_to_code"}
+{"prompt": "Where can I find the code to hide deprecated features?", "label": "doc_to_code"}
+{"prompt": "Which service handles real-time message typing indicators?", "label": "doc_to_code"}
+{"prompt": "What backend code limits simultaneous logins?", "label": "doc_to_code"}
+{"prompt": "Where is the monthly report PDF generation implemented?", "label": "doc_to_code"}
+{"prompt": "Which handler syncs external OAuth providers?", "label": "doc_to_code"}
+{"prompt": "Where is the code for blocking banned keywords in posts?", "label": "doc_to_code"}
+{"prompt": "Which class serializes user account data?", "label": "doc_to_code"}
+{"prompt": "What module handles GDPR deletion requests?", "label": "doc_to_code"}
+{"prompt": "Where is the code that validates uploaded video size?", "label": "doc_to_code"}
+{"prompt": "Which script sends inactivity warnings to users?", "label": "doc_to_code"}
+{"prompt": "Where is the code for custom font rendering in editor?", "label": "doc_to_code"}
+{"prompt": "What handles subscription downgrade confirmation?", "label": "doc_to_code"}
+{"prompt": "Where is the code for session restoration from localStorage?", "label": "doc_to_code"}
+{"prompt": "Which service syncs user avatars across platforms?", "label": "doc_to_code"}
+{"prompt": "Where is the endpoint for user theme preferences?", "label": "doc_to_code"}
+{"prompt": "What code handles bulk invite email tracking?", "label": "doc_to_code"}
+{"prompt": "Where is the feature tour popup logic coded?", "label": "doc_to_code"}
+{"prompt": "Which file handles email bounce tracking?", "label": "doc_to_code"}
+{"prompt": "Where is the logic to auto-tag uploaded content?", "label": "doc_to_code"}
+{"prompt": "What job rotates access credentials periodically?", "label": "doc_to_code"}
+{"prompt": "Which function sends daily billing reminders?", "label": "doc_to_code"}
+{"prompt": "Where is the file that triggers app crash recovery?", "label": "doc_to_code"}
+{"prompt": "What script handles domain verification for emails?", "label": "doc_to_code"}
+{"prompt": "Where is the notification badge count updated?", "label": "doc_to_code"}
+{"prompt": "Which route handles newsletter subscription toggling?", "label": "doc_to_code"}
+{"prompt": "What logic sets trial expiration dates?", "label": "doc_to_code"}
+{"prompt": "Where is the mobile deep link handler implemented?", "label": "doc_to_code"}
+{"prompt": "What does calculate_user_engagement() compute?", "label": "code_to_doc"}
+{"prompt": "Describe the function of clear_cache_by_tag()", "label": "code_to_doc"}
+{"prompt": "What happens inside schedule_data_sync_job()?", "label": "code_to_doc"}
+{"prompt": "How does transform_csv_to_json() work?", "label": "code_to_doc"}
+{"prompt": "What is handled by refresh_session_token()?", "label": "code_to_doc"}
+{"prompt": "Describe the steps taken in audit_system_config()", "label": "code_to_doc"}
+{"prompt": "What logic is used in detect_spam_activity()?", "label": "code_to_doc"}
+{"prompt": "How does rebuild_index_cache() behave?", "label": "code_to_doc"}
+{"prompt": "Explain the use of split_large_files() function", "label": "code_to_doc"}
+{"prompt": "What does validate_schema_constraints() check?", "label": "code_to_doc"}
+{"prompt": "What is the outcome of merge_user_histories()?", "label": "code_to_doc"}
+{"prompt": "How does generate_unique_user_id() function?", "label": "code_to_doc"}
+{"prompt": "Explain the implementation of encrypt_sensitive_fields()", "label": "code_to_doc"}
+{"prompt": "What happens during execute_data_retention_policy()?", "label": "code_to_doc"}
+{"prompt": "Describe what handle_multi_factor_auth() does", "label": "code_to_doc"}
+{"prompt": "What is the logic inside detect_abandoned_carts()?", "label": "code_to_doc"}
+{"prompt": "How does track_feature_usage() collect data?", "label": "code_to_doc"}
+{"prompt": "What task does build_invoice_pdf() perform?", "label": "code_to_doc"}
+{"prompt": "How is normalize_product_catalog() implemented?", "label": "code_to_doc"}
+{"prompt": "Explain what verify_api_signature() checks", "label": "code_to_doc"}
+{"prompt": "What logic is in batch_email_dispatch()?", "label": "code_to_doc"}
+{"prompt": "Describe what log_user_interaction() records", "label": "code_to_doc"}
+{"prompt": "What does rebuild_thumbnail_gallery() accomplish?", "label": "code_to_doc"}
+{"prompt": "How is determine_locale_from_ip() structured?", "label": "code_to_doc"}
+{"prompt": "What does clear_invalid_login_attempts() do?", "label": "code_to_doc"}
+{"prompt": "How is finalize_user_registration() implemented?", "label": "code_to_doc"}
+{"prompt": "What does compress_backup_files() achieve?", "label": "code_to_doc"}
+{"prompt": "Describe what revalidate_user_sessions() does", "label": "code_to_doc"}
+{"prompt": "How is extract_keywords_from_text() built?", "label": "code_to_doc"}
+{"prompt": "Explain how apply_user_settings_template() functions", "label": "code_to_doc"}
+{"prompt": "What happens inside fetch_device_metadata()?", "label": "code_to_doc"}
+{"prompt": "What does initiate_account_recovery() handle?", "label": "code_to_doc"}
+{"prompt": "Describe the purpose of optimize_sql_queries()", "label": "code_to_doc"}
+{"prompt": "How does the clean_temp_folders() method work?", "label": "code_to_doc"}
+{"prompt": "What is done by monitor_api_latency()?", "label": "code_to_doc"}
+{"prompt": "Explain the behavior of compare_document_versions()", "label": "code_to_doc"}
+{"prompt": "How does log_custom_event_metrics() function?", "label": "code_to_doc"}
+{"prompt": "What does prepare_email_campaign() initiate?", "label": "code_to_doc"}
+{"prompt": "What happens in fetch_transaction_history()?", "label": "code_to_doc"}
+{"prompt": "Describe how check_feature_flag_status() operates", "label": "code_to_doc"}
+{"prompt": "What task does disable_inactive_users() perform?", "label": "code_to_doc"}
+{"prompt": "How is upload_signed_contracts() coded?", "label": "code_to_doc"}
+{"prompt": "What logic is used in validate_import_file_format()?", "label": "code_to_doc"}
+{"prompt": "What does log_critical_errors() capture?", "label": "code_to_doc"}
+{"prompt": "Explain what archive_downloaded_reports() does", "label": "code_to_doc"}
+{"prompt": "How does update_user_timezone() behave?", "label": "code_to_doc"}
+{"prompt": "What is handled in detect_api_abuse()?", "label": "code_to_doc"}
+{"prompt": "Describe the role of sync_user_subscriptions()", "label": "code_to_doc"}
+{"prompt": "What happens in assign_default_permissions()?", "label": "code_to_doc"}
+{"prompt": "How does initiate_data_export() function?", "label": "code_to_doc"}
+{"prompt": "Which module removes unused localization files?", "label": "doc_to_code"}
+{"prompt": "Where is the logic to convert .csv uploads into JSON format?", "label": "doc_to_code"}
+{"prompt": "Which component generates account recovery tokens?", "label": "doc_to_code"}
+{"prompt": "Where is the logic for newsletter unsubscribe links?", "label": "doc_to_code"}
+{"prompt": "What file contains the logic to compare two PDF versions?", "label": "doc_to_code"}
+{"prompt": "Where is the logic to auto-assign user groups based on domain?", "label": "doc_to_code"}
+{"prompt": "Which job handles cleanup of expired license keys?", "label": "doc_to_code"}
+{"prompt": "Where is the code for formatting date values per locale?", "label": "doc_to_code"}
+{"prompt": "Which script generates short links for new resources?", "label": "doc_to_code"}
+{"prompt": "Where is the markdown rendering implemented?", "label": "doc_to_code"}
+{"prompt": "Which route disables notifications for blocked users?", "label": "doc_to_code"}
+{"prompt": "Where is the function to process anonymous feedback submissions?", "label": "doc_to_code"}
+{"prompt": "What part of the code handles automatic email opt-in?", "label": "doc_to_code"}
+{"prompt": "Which file logs outdated browser warnings?", "label": "doc_to_code"}
+{"prompt": "Where is the component that calculates page engagement time?", "label": "doc_to_code"}
+{"prompt": "What module implements database index optimization?", "label": "doc_to_code"}
+{"prompt": "Where is the logic to remove duplicated user sessions?", "label": "doc_to_code"}
+{"prompt": "Which function refreshes authentication cookies?", "label": "doc_to_code"}
+{"prompt": "What backend process blocks known bot IPs?", "label": "doc_to_code"}
+{"prompt": "Where is the code that batches API write calls?", "label": "doc_to_code"}
+{"prompt": "Which script handles timezone mapping for new users?", "label": "doc_to_code"}
+{"prompt": "What file contains fallback translations for UI?", "label": "doc_to_code"}
+{"prompt": "Where is the logic to show trial upgrade prompts?", "label": "doc_to_code"}
+{"prompt": "Which file queues content moderation tasks?", "label": "doc_to_code"}
+{"prompt": "Where is the code for periodic cleanup of cloud storage?", "label": "doc_to_code"}
+{"prompt": "What handles changing app language based on location?", "label": "doc_to_code"}
+{"prompt": "Where is the logic to trigger admin alerts on quota breach?", "label": "doc_to_code"}
+{"prompt": "Which function resets the onboarding checklist?", "label": "doc_to_code"}
+{"prompt": "Where is the implementation for detecting corrupted user files?", "label": "doc_to_code"}
+{"prompt": "Which endpoint syncs live meeting recordings?", "label": "doc_to_code"}
+{"prompt": "What service regenerates expiring access links?", "label": "doc_to_code"}
+{"prompt": "Where is the handler for redirecting legacy URLs?", "label": "doc_to_code"}
+{"prompt": "Which class provides feature access by subscription tier?", "label": "doc_to_code"}
+{"prompt": "What logic generates CSV summaries of audit logs?", "label": "doc_to_code"}
+{"prompt": "Where is the system status endpoint implemented?", "label": "doc_to_code"}
+{"prompt": "Which module deletes accounts marked for GDPR removal?", "label": "doc_to_code"}
+{"prompt": "Where is the search history cleared on logout?", "label": "doc_to_code"}
+{"prompt": "What file calculates invoice due dates?", "label": "doc_to_code"}
+{"prompt": "Which controller sends profile update confirmations?", "label": "doc_to_code"}
+{"prompt": "Where is the logic for offline sync retry?", "label": "doc_to_code"}
+{"prompt": "What job populates the trending tags section?", "label": "doc_to_code"}
+{"prompt": "Where is theme preference stored per device?", "label": "doc_to_code"}
+{"prompt": "Which route is responsible for admin impersonation?", "label": "doc_to_code"}
+{"prompt": "Where is the code for enforcing 2FA on admin accounts?", "label": "doc_to_code"}
+{"prompt": "What backend task updates payment provider metadata?", "label": "doc_to_code"}
+{"prompt": "Where is the logic for disabling access tokens on password reset?", "label": "doc_to_code"}
+{"prompt": "Which file limits retry attempts on webhook failure?", "label": "doc_to_code"}
+{"prompt": "What service calculates monthly team usage?", "label": "doc_to_code"}
+{"prompt": "Where is the handler for failed database migrations?", "label": "doc_to_code"}
+{"prompt": "Which middleware adds request tracing headers?", "label": "doc_to_code"}
+{"prompt": "What does sanitize_input_fields() do?", "label": "code_to_doc"}
+{"prompt": "Explain the logic inside build_search_index()", "label": "code_to_doc"}
+{"prompt": "What happens inside mark_user_as_inactive()?", "label": "code_to_doc"}
+{"prompt": "Describe the steps in validate_coupon_code()", "label": "code_to_doc"}
+{"prompt": "How does initiate_file_conversion() operate?", "label": "code_to_doc"}
+{"prompt": "What does clear_recent_activity_log() perform?", "label": "code_to_doc"}
+{"prompt": "How is send_welcome_notification() implemented?", "label": "code_to_doc"}
+{"prompt": "What logic is used in detect_duplicate_records()?", "label": "code_to_doc"}
+{"prompt": "Explain what delete_expired_cache_entries() handles", "label": "code_to_doc"}
+{"prompt": "What is the purpose of generate_user_otp()?", "label": "code_to_doc"}
+{"prompt": "Describe the behavior of fetch_pending_approvals()", "label": "code_to_doc"}
+{"prompt": "Where is the function that clears the app cache?", "label": "doc_to_code"}
+{"prompt": "Which controller tracks failed OTP entries?", "label": "doc_to_code"}
+{"prompt": "Where is the logic for support ticket tagging?", "label": "doc_to_code"}
+{"prompt": "Which endpoint lets admins revoke tokens?", "label": "doc_to_code"}
+{"prompt": "Where is the invoice number generation handled?", "label": "doc_to_code"}
+{"prompt": "Which class refreshes live game scores?", "label": "doc_to_code"}
+{"prompt": "Where is the QR code generation coded?", "label": "doc_to_code"}
+{"prompt": "What file manages holiday calendar syncing?", "label": "doc_to_code"}
+{"prompt": "Where is the automatic timezone detection implemented?", "label": "doc_to_code"}
+{"prompt": "Which module compresses outbound attachments?", "label": "doc_to_code"}
+{"prompt": "What file maps user subscriptions to roles?", "label": "doc_to_code"}
+{"prompt": "Where is the RSS feed for blogs generated?", "label": "doc_to_code"}
+{"prompt": "Which job cleans up broken file uploads?", "label": "doc_to_code"}
+{"prompt": "What handles persistent cookie storage?", "label": "doc_to_code"}
+{"prompt": "Where is the Slack integration webhook coded?", "label": "doc_to_code"}
+{"prompt": "Which file detects outdated browser versions?", "label": "doc_to_code"}
+{"prompt": "Where is the watermark added to PDF exports?", "label": "doc_to_code"}
+{"prompt": "Which class is responsible for media thumbnail caching?", "label": "doc_to_code"}
+{"prompt": "What route returns user activity summaries?", "label": "doc_to_code"}
+{"prompt": "Where is the email unsubscribe link handler implemented?", "label": "doc_to_code"}
+{"prompt": "Which endpoint broadcasts emergency alerts?", "label": "doc_to_code"}
+{"prompt": "Where is CAPTCHA validation triggered?", "label": "doc_to_code"}
+{"prompt": "What part of the backend tracks new signups?", "label": "doc_to_code"}
+{"prompt": "Where is daily quota usage tracked?", "label": "doc_to_code"}
+{"prompt": "Which method processes deleted account requests?", "label": "doc_to_code"}
+{"prompt": "What function handles CSV column mapping?", "label": "doc_to_code"}
+{"prompt": "Where is the referral points calculation implemented?", "label": "doc_to_code"}
+{"prompt": "Which handler manages bulk email unsubscriptions?", "label": "doc_to_code"}
+{"prompt": "What controller runs scheduled product imports?", "label": "doc_to_code"}
+{"prompt": "Where is the IP geolocation lookup performed?", "label": "doc_to_code"}
+{"prompt": "Which method manages blocked user notifications?", "label": "doc_to_code"}
+{"prompt": "What script rotates the system's API keys?", "label": "doc_to_code"}
+{"prompt": "Where is the first-time user onboarding flow implemented?", "label": "doc_to_code"}
+{"prompt": "Which route allows superadmins to impersonate users?", "label": "doc_to_code"}
+{"prompt": "What component resets counters daily?", "label": "doc_to_code"}
+{"prompt": "Where is the logic for SSO domain whitelist checks?", "label": "doc_to_code"}
+{"prompt": "Which part of the app builds Open Graph meta tags?", "label": "doc_to_code"}
+{"prompt": "What file handles voice transcription cleanup?", "label": "doc_to_code"}
+{"prompt": "Where is dark mode preference stored for users?", "label": "doc_to_code"}
+{"prompt": "What process verifies bank account ownership?", "label": "doc_to_code"}
+{"prompt": "What happens in initiate_password_reset_flow()?", "label": "code_to_doc"}
+{"prompt": "How does record_failed_login() function?", "label": "code_to_doc"}
+{"prompt": "What does encrypt_exported_data() accomplish?", "label": "code_to_doc"}
+{"prompt": "Explain the role of retry_failed_jobs()", "label": "code_to_doc"}
+{"prompt": "What is implemented in approve_user_request()?", "label": "code_to_doc"}
+{"prompt": "Describe the working of merge_conflicting_records()", "label": "code_to_doc"}
+{"prompt": "How does flag_inappropriate_content() behave?", "label": "code_to_doc"}
+{"prompt": "What happens inside track_referral_visits()?", "label": "code_to_doc"}
+{"prompt": "How is generate_temp_login_url() implemented?", "label": "code_to_doc"}
+{"prompt": "Explain what upload_profile_image() does", "label": "code_to_doc"}
+{"prompt": "What does revoke_expired_tokens() handle?", "label": "code_to_doc"}
+{"prompt": "How does the function attach_tags_to_article() behave?", "label": "code_to_doc"}
+{"prompt": "What happens in process_scheduled_notifications()?", "label": "code_to_doc"}
+{"prompt": "How is download_compressed_backup() built?", "label": "code_to_doc"}
+{"prompt": "Explain the purpose of send_feedback_request()", "label": "code_to_doc"}
+{"prompt": "What task does fetch_fraudulent_transactions() perform?", "label": "code_to_doc"}
+{"prompt": "How does update_email_preferences() function?", "label": "code_to_doc"}
+{"prompt": "Describe what clean_obsolete_logs() achieves", "label": "code_to_doc"}
+{"prompt": "What logic is written in verify_mobile_number()?", "label": "code_to_doc"}
+{"prompt": "Explain the purpose of trigger_user_achievement()", "label": "code_to_doc"}
+{"prompt": "How is get_subscription_status() implemented?", "label": "code_to_doc"}
+{"prompt": "What does remove_user_aliases() execute?", "label": "code_to_doc"}
+{"prompt": "Describe what happens in log_device_activity()", "label": "code_to_doc"}
+{"prompt": "How is split_payments_among_partners() coded?", "label": "code_to_doc"}
+{"prompt": "Explain what rollback_failed_transaction() handles", "label": "code_to_doc"}
+{"prompt": "What does fetch_third_party_logs() do?", "label": "code_to_doc"}
+{"prompt": "Describe the use of parse_user_agent_header()", "label": "code_to_doc"}
+{"prompt": "How is get_previous_version() implemented?", "label": "code_to_doc"}
+{"prompt": "What is the result of execute_data_export()?", "label": "code_to_doc"}
+{"prompt": "Which controller handles subscription renewals?", "label": "doc_to_code"}
+{"prompt": "Where is the endpoint to download audit logs?", "label": "doc_to_code"}
+{"prompt": "Which file contains the logic to trigger OTP expiration?", "label": "doc_to_code"}
+{"prompt": "Where is the image optimization handled in the frontend?", "label": "doc_to_code"}
+{"prompt": "Which service handles failed invoice retries?", "label": "doc_to_code"}
+{"prompt": "What job removes abandoned shopping carts?", "label": "doc_to_code"}
+{"prompt": "Where is the logic for language detection on login page?", "label": "doc_to_code"}
+{"prompt": "Which route refreshes user tokens on login?", "label": "doc_to_code"}
+{"prompt": "What function manages feedback form submissions?", "label": "doc_to_code"}
+{"prompt": "Where is IP rate limiting enforced?", "label": "doc_to_code"}
+{"prompt": "What file handles saving user theme preferences?", "label": "doc_to_code"}
+{"prompt": "Which function archives inactive teams?", "label": "doc_to_code"}
+{"prompt": "Where is the code for checking banned email domains?", "label": "doc_to_code"}
+{"prompt": "Which method removes duplicate workspace invitations?", "label": "doc_to_code"}
+{"prompt": "Where is the logic to schedule weekly reports?", "label": "doc_to_code"}
+{"prompt": "What handles translation of error messages?", "label": "doc_to_code"}
+{"prompt": "Which script syncs contact imports with CRM?", "label": "doc_to_code"}
+{"prompt": "Where is the logic to upload scanned receipts?", "label": "doc_to_code"}
+{"prompt": "What component filters spam in contact forms?", "label": "doc_to_code"}
+{"prompt": "Which service tracks multi-device sessions?", "label": "doc_to_code"}
+{"prompt": "Where is the code that updates task priorities?", "label": "doc_to_code"}
+{"prompt": "Which route deletes unused media files?", "label": "doc_to_code"}
+{"prompt": "Where is the logic to rotate log files daily?", "label": "doc_to_code"}
+{"prompt": "What script resets demo data daily?", "label": "doc_to_code"}
+{"prompt": "Which module contains email footer templates?", "label": "doc_to_code"}
+{"prompt": "What function maps imported data fields?", "label": "doc_to_code"}
+{"prompt": "Where is the password expiry warning handled?", "label": "doc_to_code"}
+{"prompt": "Which class verifies webhook signatures?", "label": "doc_to_code"}
+{"prompt": "What handles adding alt tags to uploaded images?", "label": "doc_to_code"}
+{"prompt": "Where is the logic for calendar reminder notifications?", "label": "doc_to_code"}
+{"prompt": "What file updates analytics dashboard metrics?", "label": "doc_to_code"}
+{"prompt": "Where is the system-wide read-only mode triggered?", "label": "doc_to_code"}
+{"prompt": "Which handler cleans up unused API tokens?", "label": "doc_to_code"}
+{"prompt": "Where is the code that detects phishing attempts?", "label": "doc_to_code"}
+{"prompt": "Which job syncs scheduled posts with social media?", "label": "doc_to_code"}
+{"prompt": "Where is the preview generation for uploaded videos?", "label": "doc_to_code"}
+{"prompt": "What module fetches live weather data?", "label": "doc_to_code"}
+{"prompt": "Which function maps CRM fields to internal schema?", "label": "doc_to_code"}
+{"prompt": "What handler saves in-app tutorial progress?", "label": "doc_to_code"}
+{"prompt": "Where is the logic to override user locales?", "label": "doc_to_code"}
+{"prompt": "What endpoint resets MFA recovery codes?", "label": "doc_to_code"}
